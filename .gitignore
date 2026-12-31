@@ -1,0 +1,9 @@
+node_modules
+dist/
+.DS_Store
+__pycache__/
+# Made or downloaded by the tools in assets/tools.
+assets/tools/text/download/
+assets/tools/pictures/download/
+assets/tools/voice/voices/
+assets/tools/voice/.lock

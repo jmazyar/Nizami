@@ -1,0 +1,655 @@
+# The scenes of the five books in simple words, written for this app from Nizami's text.
+# == name | part | couplets of Nizami (part:couplet, counted from 1)
+# fa: / en: the title; the lines after it are paragraphs. en>: what the couplets say.
+# A picture of the same name in ../pictures/pages.json stands with the scene.
+
+== owls | m23 | m23:10 m23:11
+fa: انوشیروان و دو جغد
+روزی انوشیروان به شکار رفت و اسبش او را از همراهان شاهانه دور کرد. تنها وزیرش با او ماند. شاه بود و وزیر، و دیگر هیچ‌کس.
+در آن شکارگاه، شاه دهی دید ویران چون دل دشمن. دو جغد آن‌جا تنگ هم نشسته بودند و یکدیگر را صدا می‌زدند. شاه پرسید: «این دو چه می‌گویند؟ این آوازها برای چیست؟»
+وزیر گفت: «ای شاه روزگار، اگر بخواهی می‌گویم. این آواز برای خوشی نیست، سخن عروسی است. این مرغ دخترش را به آن مرغ داده است و بامداد از او شیربها می‌خواهد.»
+وزیر گفت: «می‌گوید همین ده ویران را به ما بده و چند ده دیگر هم مانند این. آن یکی پاسخ می‌دهد: از این بگذر؛ ستم شاه را ببین و غم مخور. اگر شاه این است، چندی نمی‌گذرد که صد هزار ده ویران به تو می‌دهم.»
+این سخن چون آتش در شاه گرفت. فریاد کشید، دست بر سر زد و زمانی گریست؛ از بیداد جز گریه چه به دست می‌آید؟ انگشت به دندان گزید و گفت: «ببین که ستم تا کجا رفته است: به مرغان هم رسیده!»
+شاه گفت: «من به جای مرغ خانگی، جغد در این ده نشانده‌ام. تا کی مال مردم را به زور بگیرم و از مرگ و گور غافل باشم؟ خدا این کشور را به من داد تا کار ناشایست نکنم. من مسی هستم که رویش را زراندود کرده‌اند.»
+«چرا نام خود را با ستم بد کنم؟ این ستم را بر خودم می‌کنم. روز قیامت از من می‌پرسند و باز می‌پرسند. از این همه گوهر و گنج، سام چه برداشت و فریدون چه برد؟ من در پایان چه به دست دارم؟»
+شاه از این اندیشه چنان گرم شد که نعل اسبش از گرمای نفس او نرم شد. چون به لشکر و پرچم‌هایش رسید، بوی مهربانی به آن سرزمین رسید. همان دم باج آن‌جا را بخشید و رسم بد و راه ستم را برداشت.
+داد را همه‌جا گسترد و تا نفس آخر از آن بازنگشت. سال‌ها گذشت؛ او رفت و آوازهٔ دادگری‌اش ماند. نظامی می‌گوید: هر که در داد را بزند، چنین نامی می‌یابد. عمرت را به شاد کردن دل‌ها بگذران، تا خدا هم از تو شاد باشد.
+en: Anushirvan and the two owls
+One day King Anushirvan was out hunting, and his horse carried him far away from his train of nobles. Only his vizier was still with him. There was the king, there was the vizier, and there was nobody else.
+In that hunting country the king saw a village as ruined as the heart of an enemy. Two owls sat there close together, calling to each other. “What are these two saying?” asked the king. “What are these cries about?”
+“My king,” said the vizier, “I will tell you, if you wish. They are not singing for pleasure; this is talk of a wedding. This bird has given his daughter to that one, and in the morning he wants her bride price.”
+“‘Leave us this ruined village,’ he says, ‘and give us a few more like it.’ The other answers: ‘Leave that. Look at the king’s injustice, and do not worry. If the king is this king, before long I shall give you a hundred thousand ruined villages.’”
+The words caught in the king like fire. He cried out, struck his head with his hand and wept. What comes of injustice but tears? He bit his finger and said: “See how far injustice has gone: it has reached even the birds!”
+“Where the hens of a farm should be,” said the king, “I have put owls. How long shall I take people’s goods by force, and forget death and the grave? God gave me this kingdom so that I should not do what is wrong. I am only copper that has been covered with gold.”
+“Why should I spoil my own name with injustice? It is myself that I wrong. On the day of judgement they will ask me about this, and ask again. Of all these jewels and treasures, what did Sam take with him, and what did Feridun? What shall I hold in my hand at the end?”
+The king grew so hot with this thought that his breath made the shoes of his horse soft. When he reached his army and his banners, a scent of kindness reached the land. At once he forgave the taxes of that place, and did away with the bad custom and the way of injustice.
+He spread justice everywhere, and did not turn from it to his last breath. Years went by; he is gone, and the fame of his justice has stayed. Whoever knocks at the door of justice, says Nizami, wins such a name. Spend your life in making hearts glad, so that God may be glad with you.
+en>: “Leave that,” said the other. “Look at the king's injustice, and do not worry. If the king is this one, it will not be long before I give you a hundred thousand ruined villages.”
+
+== sanjar | m27 | m27:2 m27:17 m27:26
+fa: پیرزن و سلطان سنجر
+پیرزنی که بر او ستم رفته بود، دامن سلطان سنجر را گرفت و گفت: «ای شاه، از تو شرم و داد کم دیده‌ام و همه‌ساله ستم.» شحنه‌ای مست نیم‌شب به خانه‌اش ریخته بود، او را موی‌کشان بیرون آورده و به خونی متهم کرده بود که از آن خبر نداشت.
+پیرزن نترسید و گفت شاهی که مردم را نگه ندارد شاه نیست، غارتگر است؛ شاه باید مرهم زخم‌ها باشد.
+سنجر که خراسان را گرفته بود، این سخن را آسان گرفت و نظامی می‌گوید که زیانش را هم دید.
+en: The old woman and Sultan Sanjar
+An old woman who had been wronged took hold of Sultan Sanjar's robe. “O king,” she said, “I have seen little shame in you, and injustice all the year round.” A drunken officer had broken into her house at midnight, dragged her out by the hair and accused her of a murder she knew nothing of.
+She was not afraid. A king who does not protect his people, she told him, is no king but a robber. He should be the balm on their wounds.
+Sanjar, who had conquered Khorasan, took her words lightly, and Nizami says that he paid for it.
+en>: O king, I have seen little shame in you and injustice all the year round. You are a slave, and claim to be a king; you are no king when you bring ruin. Make old women glad with a kind word, and remember this from an old woman.
+
+== brickmaker | m29 | m29:14 m29:15
+fa: پیر خشت‌زن
+در گوشه‌ای از شام پیری زندگی می‌کرد که پیراهنش را از گیاه می‌بافت و با خشت‌زدن نان می‌خورد. جوانی خوش‌رو به او رسید و گفت: «این چه خواری است؟ کار گِل را رها کن. هیچ‌کس نان را از تو دریغ نمی‌کند. تو پیری؛ کار جوانان را به جوانان بسپار.»
+پیر گفت: «جوانی مکن. من دست به این کار برده‌ام تا روزی دستم را پیش تو دراز نکنم. نان من از دسترنج خود من است؛ سرزنشم مکن.»
+جوان از این پاسخ گریان شد و رفت.
+en: The old brickmaker
+In a corner of Syria lived an old man who wove his shirt from grass and earned his bread by making bricks. A handsome youth came by and said: “What a lowly life! Leave the clay. Nobody would refuse you a piece of bread. You are old; leave young men's work to the young.”
+“Do not talk like a child,” said the old man. “I took up this work so that I need never hold out my hand to you. I eat from the labour of my own hands. Do not blame me for it.”
+The young man went away in tears.
+en>: I took up this craft so that I should never hold out my hand to you. I am no one's servant for the sake of treasure; I eat what my own hands have earned.
+
+== hunter | m31 | m31:19 m31:21
+fa: صیاد و سگ گم‌شده
+صیادی سگی داشت دلیر چون شیر، که یار سفر و پاسبان شب و روز او بود. روزی سگ گم شد. صیاد غمگین بود، ولی شکیبایی کرد.
+روباهی از دور آمد و به ریشخند گفت: «شنیدم سگت از دست رفته. دیگر کباب روباه نخواهی خورد! چرا غم نمی‌خوری؟» صیاد گفت: «شب آبستن است. در این جهان نه شادی می‌ماند و نه غم؛ هر دو می‌گذرند.»
+هنوز سخنش تمام نشده بود که گردی برخاست. سگ از میان گرد بیرون آمد، چرخی زد و روباه را گرفت.
+en: The hunter who lost his dog
+A hunter had a dog as brave as a lion, his companion on every journey and his guard by day and night. One day the dog was lost. The hunter grieved, but he was patient.
+A fox came by and mocked him: “I hear your dog is gone. No more roast fox for you! Why do you not weep?” The hunter said: “The night is pregnant; who knows what it will bring? Neither joy nor sorrow stays in this world. Both pass.”
+He was still speaking when a cloud of dust rose. Out of it came the dog, ran round them once or twice, and seized the fox.
+en>: I am glad that in this narrow old house neither joy nor sorrow lasts. The stars and the heavens keep turning; ease and hardship keep passing.
+
+== jesus | m39 | m39:8 m39:10 m39:11
+fa: عیسی و سگ مرده
+عیسی از بازارچه‌ای می‌گذشت. سگی مرده بر گذرگاه افتاده بود و گروهی گردش ایستاده بودند. یکی گفت بویش مغز را تاریک می‌کند، دیگری گفت دیدنش چشم را کور می‌کند. هر کس عیبی بر آن مردار شمرد.
+نوبت به عیسی رسید. او عیب‌ها را رها کرد و گفت: «مروارید به سپیدی دندان‌های او نیست.»
+نظامی می‌گوید: عیب دیگران و خوبی خود را مبین؛ سر در گریبان خویش کن.
+en: Jesus and the dead dog
+Jesus was passing through a little market. A dead dog lay in the road, and a crowd stood round it. One said its smell darkened the mind, another that the sight of it could make you blind. Everyone found some fault with it.
+Then it was the turn of Jesus. He left the faults aside and said: “Pearls are not as white as its teeth.”
+Do not look at the faults of others and at your own goodness, says Nizami. Look into yourself.
+en>: He said: “Of all that is painted in His palace, no pearl is as white as its teeth.” Do not look at others' faults and your own kindness; lower your eyes to your own collar. On the day you take a mirror in your hand, break yourself, and do not worship yourself.
+
+== sages | m43 | m43:4 m43:19
+fa: دو حکیم و جام زهر
+دو حکیم در یک خانه بودند و هیچ‌کدام دیگری را برنمی‌تافت. قرار گذاشتند که هر یک زهری بسازد و دیگری بنوشد، تا خانه برای یکی بماند.
+حکیم نخست زهری ساخت که سنگ سیاه را آب می‌کرد. دومی آن را نوشید، با پادزهر راهش را بست و تندرست بازگشت. سپس گلی از باغ چید، افسونی بر آن خواند و به دست رقیب داد.
+آن گل زهری نداشت، ولی ترس بر رقیب چیره شد و او را کشت. یکی زهر را از تن بیرون کرد و دیگری از بیم یک گل جان داد.
+en: The two sages and the cup of poison
+Two sages shared one house, and neither could bear the other. They agreed that each should make a poison for the other to drink, so that the house would be left to one of them.
+The first made a poison that could melt black stone. The second drank it, stopped it with an antidote, and came back unharmed. Then he picked a flower in the garden, breathed a spell over it and gave it to his rival.
+There was no poison in the flower. But fear took hold of the rival, and he died. One man had driven real poison out of his body; the other was killed by a rose and his own imagination.
+en>: Who has seen a sheath with room for two swords? Who has seen a feast with room for two Jamshids? The one drove the poison from his body by his skill; the other died of a flower, by his own imagining.
+
+== portrait | k20 | k20:31 k20:32 k20:33
+fa: نقش خسرو بر درخت
+شاپور، نقاش و هم‌نشین خسرو، از زیبایی شیرین، برادرزادهٔ مهین‌بانو فرمانروای ارمن، برای او گفته بود و خسرو نادیده دل باخته بود. شاپور به ارمن رفت تا شیرین را به او برساند.
+سحرگاه، پیش از آن‌که دختران به چمن بیایند، چهرهٔ خسرو را کشید و بر درختی گذاشت. شیرین نقش را دید و ساعتی از آن چشم برنداشت. نگهبانان از بیم دیو پاره‌اش کردند، ولی شاپور بار دوم و سوم هم آن را کشید.
+سرانجام خود شاپور پیدا شد و راز را گفت. شیرین بر شبدیز، اسبی که باد هم به گردش نمی‌رسید، نشست و تنها رو به مداین نهاد.
+en: The portrait on the tree
+Shapur, painter and companion of Khosrow, had told the prince of Shirin, niece of Mahin Banu who ruled Armenia, and Khosrow had fallen in love with a girl he had never seen. So Shapur went to Armenia to bring her to him.
+At dawn, before the maidens came to their meadow, he drew the face of Khosrow and left it on a tree. Shirin saw it and could not look away. Her guardians tore it up for fear of demons, but Shapur drew it a second time, and a third.
+At last Shapur showed himself and told her the secret. Shirin mounted Shabdiz, the horse that the wind itself could not catch, and rode alone for Ctesiphon.
+en>: They brought the portrait to her, and she bent over it for hours. She could not take her heart from it, nor could she take it in her arms. With every look she grew more drunk; with every cup she was more lost.
+
+== spring | k25 | k25:41 k25:101
+fa: دیدار در چشمه‌سار
+دشمنان به نام خسروی جوان سکه زدند و آن را به همهٔ شهرها فرستادند. شاه پیر گمان کرد پسرش تخت را می‌خواهد و خواست او را به بند بکشد. بزرگ‌امید دانا به خسرو هشدار داد: «چندی از این‌جا برو.»
+خسرو به زنان کاخ گفت که به شکار می‌رود. گفت: «اگر مهمانی آمد، چون طاووسی نشسته بر پر زاغ، گرامی‌اش بدارید.» آن‌گاه رو به ارمن نهاد و از بیم پدر چنان تند راند که راه دو روز را یک‌روزه می‌رفت.
+شیرین هم در راه بود. تنها بر شبدیز، با جامهٔ پسران، چهارده شبانه‌روز راه پیمود و ده به ده نشانی پرسید. سپیده‌دمی به چمنزاری رسید که چشمه‌ای چون آب زندگی در آن بود.
+خسته بود و پر از گرد راه. گرد چشمه گشت و هیچ‌کس را ندید. پس اسب را بست، پرندی آبی به خود پیچید و در آب رفت.
+همان نزدیکی، اسب‌های خسرو از راه خسته شدند. او آن‌ها را به غلامان سپرد و تنها به چمنزار آمد. اسبی بسته دید و ماه‌رویی در آب، و آهسته گفت: «کاش این زیبا از آن من بود! کاش این اسب از آن من بود!» روزی هر دو از آن او می‌شدند، اما او نمی‌دانست.
+شیرین گیسویش را شانه می‌زد و او را نمی‌دید. ناگهان چشمش به سوار افتاد و چون مهتاب در آب لرزید. چاره‌ای ندید جز آن‌که گیسو را، چون شب بر ماه، بر خود بپوشاند. دل خسرو آتش گرفته بود، ولی جوانمردی کرد و رو گرداند.
+شیرین چون پری بیرون آمد، جامه پوشید و بر شبدیز نشست. با خود گفت: «اگر این یار من نیست، پس دلم را چگونه برد؟» اما شنیده بود که خسرو سراپا سرخ می‌پوشد، و این سوار چنین نبود. نمی‌دانست که شاهان در راه، از بیم دشمن، جامهٔ دیگر می‌پوشند.
+دلش می‌گفت بمان. باز با خود گفت: «رو به دو محراب نمی‌توان نماز خواند. اگر هم این شاه باشد، میان راه جای پرسیدن نیست.» اسب را چون عقاب پرواز داد. دمی بعد خسرو بازنگریست و کسی را ندید.
+خسرو همه‌جا را گشت؛ حتی بر شاخه‌ها نگاه کرد، گویی او مرغی شده و پریده بود. کنار چشمه گریست و گفت: «به فرات رسیدم و لب تر نکردم.» با خود گفت شاید پری بود، و پری همیشه از آدمی می‌گریزد. ناامید راه ارمن را در پیش گرفت. دو دلداده به هم رسیده و از هم گذشته بودند.
+en: The meeting at the spring
+Enemies struck coins in young Khosrow’s name and sent them to every city. The old king believed that his son wanted the throne, and meant to put him in chains. Wise Bozorg-Omid warned Khosrow: “Go away for a while.”
+Khosrow told the women of his palace that he was going hunting. “If a guest comes,” he said, “like a peacock sitting on a raven’s wing, hold her dear.” Then, in fear of his father, he rode for Armenia, two days’ journey in one.
+Shirin was on the road too. Alone on Shabdiz, dressed as a boy, she rode fourteen days and nights, asking her way from village to village. One dawn she came to a meadow, and in it was a spring like the water of life.
+She was tired and covered with dust. She rode round the spring and saw nobody. So she tied up her horse, wrapped herself in blue silk and went into the water.
+Close by, Khosrow’s horses grew tired. He left them with his servants and came to the meadow alone. He saw a horse tied up and a lovely girl in the water, and said softly: “If only this beauty were mine! If only this horse were mine!” One day both would be, but he did not know it.
+Shirin was combing her hair and did not see him. Suddenly she saw the rider, and trembled like moonlight in water. All she could do was to spread her hair over herself, like night over the moon. Khosrow’s heart was on fire, but he nobly turned his eyes away.
+Quick as a fairy, Shirin came out, dressed and mounted Shabdiz. “If this is not my beloved,” she thought, “how did he steal my heart?” But she had heard that Khosrow wore red from head to foot, and this rider did not. She did not know that kings wear other clothes on the road, for fear of enemies.
+Stay, said her heart. But then she thought: “Nobody can pray towards two altars. And if this is the king, the open road is no place to ask him.” She let her horse fly like an eagle. A moment later Khosrow looked round and saw nobody.
+He searched everywhere, even up in the branches, as if she were a bird. He wept beside the spring and said: “I came to a great river, and did not wet my lips.” Perhaps she was a fairy, he thought, and fairies always flee from people. Sadly he took the road to Armenia. The lovers had met, and passed each other by.
+en>: How often good fortune comes along the road, and a man who is not aware of it loses his way! Now he washed his eyes in the water of the spring, now he searched the water, like a fish, for his moon.
+
+== contest | k57 | k57:1 k57:2 k57:5 k57:7
+fa: مناظرهٔ خسرو و فرهاد
+فرهاد، سنگ‌تراشی چیره‌دست، برای شیرین جویی در سنگ کند تا شیر گوسفندان از چراگاه دور به کاخش برسد، و خود دل به او باخت. خسرو که شنید، او را به بارگاه خواند تا با زر یا بیم از این عشق بازش دارد.
+خسرو پرسید و فرهاد پاسخ داد، کوتاه و بی‌ترس، تا آن‌که شاه درماند و به یارانش گفت که کسی به این حاضرجوابی ندیده است.
+پس کاری نشدنی از او خواست: راهی از میان کوه بیستون بگشا. فرهاد پذیرفت، به این شرط که خسرو از شیرین دست بشوید.
+en: The contest of Khosrow and Farhad
+Farhad, a master stonecutter, carved a channel through the rock for Shirin, so that milk from the far pastures could flow to her castle, and he lost his heart to her. When Khosrow heard, he called him to court, to turn him from this love with gold or with fear.
+The king asked and Farhad answered, briefly and without fear, until the king had nothing left to say and told his friends he had never met a man so quick to reply.
+So he asked for the impossible: cut a road through Mount Bisotun. Farhad agreed, on one condition: Khosrow must give up Shirin.
+en>: First he asked: “Where are you from?” He said: “From the royal city of friendship.” He asked: “What do people work at there?” He said: “They buy sorrow and sell their souls.” He asked: “How is your love for Shirin?” He said: “It is more than my own sweet life.” He asked: “When will you clear your heart of her?” He said: “When I am asleep under the earth.”
+
+== horse | k59 | k59:37 k59:38 k59:39
+fa: فرهاد و اسب شیرین
+شیرین به بیستون رفت تا کار فرهاد را ببیند و جامی شیر به دست او داد. هنگام بازگشت، اسبش از پا افتاد.
+فرهاد که دید اسب بر زمین می‌افتد، اسب و سوار را با هم بر گردن گرفت و تا کاخ برد، چنان نرم که مویی از شیرین آزرده نشد. سپس بازگشت و تیشه را برداشت.
+en: Farhad carries Shirin and her horse
+Shirin rode to Bisotun to see Farhad at work, and gave him a cup of milk with her own hand. On the way home her horse broke down.
+When Farhad saw the horse about to fall, he took horse and rider together on his shoulders and carried them to the castle, so gently that not a hair on Shirin was hurt. Then he went back and picked up his axe.
+en>: When the lover saw that his quick beloved would fall like wind to the dust, he lifted the horse and its rider upon his neck and made her task easy. So tenderly he bore her to her castle that not one hair on Shirin was hurt.
+
+== bisotun | k60 | k60:39 k60:49 k60:50
+fa: مرگ فرهاد
+خسرو به فرهاد قول داده بود: اگر از میان کوه بیستون راهی بگشایی، از شیرین دست می‌کشم. گمان می‌کرد این کار از کسی برنمی‌آید. فرهاد نخست چهرهٔ شیرین را بر سنگ کند؛ سپس از بامداد تا شام به یاد او کوه را می‌برید.
+شب که می‌شد، پیش آن نقش می‌رفت، پایش را می‌بوسید و می‌گریست. آن‌گاه از کوه بالا می‌رفت و به کاخ شیرین نگاه می‌کرد. می‌گفت: «می‌دانم که از من یاد نمی‌کنی. اما من شب و روز به یاد تو هستم.»
+روزی شیرین خود به دیدن کار او آمد. از آن ساعت بازوی فرهاد چنان نیرو گرفت که با هر ضربه کوهی را می‌انداخت. خبرآوران به خسرو گفتند: «اگر یک ماه دیگر چنین نیرومند بماند، راه را از پشت کوه بیرون می‌آورد.»
+خسرو آرامشش را از دست داد و از پیران دانا چاره خواست. گفتند: «کسی را بفرست تا بگوید شیرین ناگهان مرده است؛ شاید دستش چندی از کار بماند.» مردی بدزبان و ترش‌رو یافتند، به او وعدهٔ زر دادند و از شمشیر ترساندند.
+مرد به بیستون آمد و فرهاد را تیشه به دست دید، چون شیری که از بند جسته باشد. فرهاد به یاد روی شیرین شعر می‌خواند و سنگ در دستش نرم بود. مرد گفت: «ای نادان، چه می‌کنی؟» فرهاد گفت: «به شادی نام یاری کار می‌کنم که صد بار از جان شیرین‌تر است.»
+مرد سنگ‌دل آهی کشید، گویی غمگین است. گفت: «شیرین مرد و فرهاد خبر ندارد! او را با اشک شستند، به خاک سپردند و بازگشتند.»
+چون این سخن به گوش فرهاد رسید، مانند کوهی از بلندی کوه فرو افتاد. گفت: «افسوس، رنج بردم و آسایش ندیدم. از صد گوسفند، گرگ همان یکی را می‌برد که از آن درویش است. چراغ جهان خاموش شد؛ چرا روز من شب نشود؟»
+گفت: «در جهان نیستی به شیرین می‌رسم. با یک خیز تا آن‌جا می‌دوم.» درد شیرین را به همهٔ جهان فریاد زد، زمین را به یاد او بوسید و جان داد.
+شیرین چون ابر بهار بر او گریست و گنبدی بلند بر خاکش ساخت. خسرو هم پشیمان شد. می‌گویند فرهاد با شنیدن آن خبر، تیشه را از کوه پرت کرده بود. دستهٔ تیشه از چوب انار بود؛ در خاک نمناک نشست و درختی شد که انارش دوای بیماران است. نظامی آن درخت را ندید، اما داستانش را در کتابی خواند.
+en: The death of Farhad
+Khosrow had given Farhad his word: cut a road through Mount Bisotun, and I will give up Shirin. He thought that no man could do it. First Farhad carved the face of Shirin in the rock; then he cut the mountain from morning till evening, thinking of her.
+At night he went to her picture, kissed its feet and wept. Then he climbed up and looked towards Shirin’s castle. “You do not think of me, I know,” he said. “But I think of you day and night.”
+One day Shirin herself came to see him at work. From that hour Farhad’s arm was so strong that every blow brought down a mountain. “One more month like this,” the spies told Khosrow, “and he will bring the road out on the other side.”
+Khosrow lost his calm and asked wise old men for help. “Send someone to say that Shirin has suddenly died,” they said. “Perhaps his hand will rest for a while.” They found a sour man with a bad tongue, promised him gold and threatened him with the sword.
+The man found Farhad, axe in hand, like a lion that has broken its chain. He was singing of Shirin’s face, and the stone was soft in his hands. “Fool, what are you doing?” asked the man. “I work for the joy of a friend’s name,” said Farhad, “a friend a hundred times sweeter than life.”
+The hard-hearted man sighed as if he were sad. “Shirin is dead,” he said, “and Farhad does not know! They washed her with tears, gave her to the earth and went home.”
+When these words reached Farhad’s ear, he fell like a mountain from the height of the mountain. “Alas,” he said, “I have toiled and found no rest. Out of a hundred sheep the wolf takes the one that is the poor man’s. The lamp of the world is out; why should my day not turn to night?”
+“I shall reach Shirin in the land of not-being,” he said. “In one bound I shall run there.” He cried his grief for Shirin to the world, kissed the ground in her memory and gave up his life.
+Shirin wept for him like a spring cloud, and built a high dome over his grave. Khosrow too was sorry. They say that Farhad, hearing the news, had thrown his axe from the mountain. Its handle of pomegranate wood stuck in damp earth and became a tree whose fruit heals the sick. Nizami never saw that tree, but read of it in a book.
+en>: When these words fell upon Farhad's ear, he fell like a mountain from the mountain's arch. “I shall reach Shirin in the land of not-being; in one bound I shall run there.” He cried his grief for Shirin to the world, kissed the ground in her memory and gave up his life.
+
+== castle | k67 | k67:86 k67:87
+fa: خسرو در پای کاخ شیرین
+سال‌ها گذشت. خسرو در این میان با مریم، دختر قیصر روم، و سپس با شکر اصفهانی زندگی کرده بود. در زمستانی سرد، به بهانهٔ شکار و سرمست از باده، به سوی کاخ شیرین راند.
+شیرین در کاخ را بست. بیرون دیوار سراپرده‌ای زرین برایش زد، گوهر بر سرش ریخت و خود از بام با او سخن گفت. خسرو خواهش می‌کرد و شیرین پاسخ می‌داد: او همسر پیمان‌بسته می‌شود، نه بازیچهٔ یک شب.
+خسرو شبانه در برف و باران بازگشت، و شیرین از رفتنش پشیمان شد.
+en: Khosrow below Shirin's castle
+Years went by. Khosrow had meanwhile lived with Maryam, daughter of the emperor of Rum, and then with Shekar of Isfahan. One cold winter, flushed with wine and pretending to hunt, he rode to Shirin's castle.
+Shirin had the gate shut. She put up a golden tent for him outside the wall, showered him with jewels, and spoke to him from the roof. He pleaded; she answered. She would be his wedded wife, not the toy of a night.
+Khosrow rode away in the dark through snow and rain, and Shirin was sorry that he had gone.
+en>: You must be a friend to me; I cannot turn back without having seen you. And if you wish me not to stay here long, let me at least see you from where you stand.
+
+== songs | k80 | k12:3 k12:4
+fa: نکیسا و باربد
+شیرین پنهانی به لشکرگاه خسرو آمد و در خیمه‌ای نشست. دو نوازندهٔ بزرگ شاه، نکیسا با چنگ و باربد با بربط، رو‌به‌روی هم نشستند.
+نکیسا از زبان شیرین می‌خواند و باربد از زبان خسرو. هشت بار آواز میانشان رفت و آمد و هر آنچه دو دلداده نتوانسته بودند به هم بگویند، گفته شد. آن‌گاه شیرین از پرده بیرون آمد.
+en: Nakisa and Barbad
+Shirin came secretly to Khosrow's camp and sat hidden in a tent. The king's two great musicians, Nakisa with his harp and Barbad with his lute, sat down facing each other.
+Nakisa sang for Shirin and Barbad for Khosrow. Eight songs went back and forth, and everything the lovers had not been able to say to each other was said. Then Shirin came out from behind the curtain.
+en>: Be a slave of love, for this is the true thought; it is the calling of all who have a heart. The world is love, and all else is pretence; everything is a game except the game of love.
+
+== wedding | k89 | k113:37 k113:38
+fa: پیوند خسرو و شیرین
+خسرو شیرین را با شکوهی بسیار، در تخت روانی زرین، از کاخش به مداین آورد و با او پیمان زناشویی بست.
+شیرین تنها همسر شاه نبود؛ او را به داد و دانش می‌خواند. به او گفت که دل مردم را نگه دارد، چون آه ستم‌دیدگان بنیاد پادشاهی را می‌کند. پس خسرو بزرگ‌امید دانا را خواند و از او دربارهٔ آسمان و زمین و جان پرسید.
+en: Khosrow and Shirin are married
+In great splendour, in a golden litter, Khosrow brought Shirin from her castle to Ctesiphon, and they were married.
+She was more than the wife of the king; she called him to justice and to learning. Take care of your people's hearts, she told him, for the sighs of the wronged tear up the roots of a throne. So Khosrow sent for the sage Bozorg-Omid and asked him about the heavens, the earth and the soul.
+en>: Well done, Shirin, and the sweetness of her dying! Well done, that giving and that winning of life! So it must be to die in love; so must a soul be given to the beloved.
+
+== tomb | k112 | k112:23 k113:33 k113:36
+fa: مرگ خسرو و شیرین
+خسرو از جهان کناره گرفت و به آتشکده رفت. پسرش شیرویه، که هرگز با او مهربان نبود، چون شیری مست بر تخت نشست. سرانجام پدر را به بند کشید و جز شیرین کسی را پیش او نگذاشت.
+خسرو به شیرین می‌گفت: «با تو، در صد بند هم آزادم. اگر بخت از دست رفت، تو هستی، پس همه چیز دارم.» شیرین دلداری‌اش می‌داد: «هر که تب کند نمی‌میرد. بسا قفلی که چون خوب ببینی، کلید است.»
+شبی تاریک بود و ماه نوری نداشت. بند زرین بر پای شاه بود. شیرین پاهای آزرده‌اش را می‌مالید و می‌بوسید و داستان‌های مهرآمیز می‌گفت؛ که با آواز داستان خوش می‌توان خفت. چون شاه دیگر پاسخ نداد، خواب شیرین را هم برد.
+آن‌گاه مردی دیوچهره، شمشیر به دست، از روزن بام پایین آمد. پهلوی شاه را درید و شمع را کشت. سپس چون عقابی از روزن بیرون رفت.
+خسرو چشم گشود و دانست که می‌میرد. تشنه بود و خواست شیرین را بیدار کند و آب بخواهد. اما با خود گفت: «او شب‌ها نخفته است. اگر مرا چنین ببیند، دیگر از زاری نمی‌خوابد. بهتر که من مرده باشم و او خفته.» پس بی‌صدا جان داد.
+خون گرم شاه شیرین را بیدار کرد. پوشش را کنار زد، آه کشید و آن شب بسیار گریست. سپس تن شاه را با گلاب و کافور شست، تا چون نور درخشید، و او را شاهانه آراست.
+شیرویه شیرین را برای خود می‌خواست و پنهانی پیغام داد: «یک هفته سوگوار باش؛ سپس به باغ من بیا تا کلید گنج‌ها را به تو بسپارم.» شیرین از خشم جوشید، ولی او را به وعده‌ای خاموش کرد. آن‌گاه هر چه از خسرو مانده بود، برای آمرزش او به بینوایان بخشید.
+بامداد شاهان تابوت خسرو را، آراسته به زر و مروارید، بر دوش بردند. شیرین با پرند زرد و حریر سرخ، چون عروسان، پای‌کوبان در پی تابوت می‌رفت. همه گمان کردند که غمگین نیست، و شیرویه گمان کرد که دل شیرین با او است.
+در آرامگاه، شیرین در را به روی مردم بست. زخم خسرو را بوسید، او را در آغوش گرفت و همان‌جا کنار او جان داد. بیرون آوازش را شنیدند: «جان با جان و تن با تن پیوست.» بزرگان در گنبد را بر آن دو بستند و نوشتند که جز شیرین کسی جانش را برای دیگری نداده است. خدایا، این خاک را تازه بدار و این دو یار مهربان را بیامرز.
+en: The death of Khosrow and Shirin
+Khosrow had withdrawn from the world to the fire temple. His son Shiruyeh, who had never loved him, sat down on the throne like a drunken lion. He put his father in chains, and let nobody stay with him but Shirin.
+“With you I am free even in a hundred chains,” Khosrow told her. “If fortune is gone, you are here, and so I have everything.” Shirin comforted him: “Not every fever kills. Many a lock, when you look well, is a key.”
+One dark night, when the moon had no light, Shirin rubbed and kissed the king’s feet in their golden chains and told him tender stories, for it is good to fall asleep to a story. When the king no longer answered, sleep took Shirin too.
+Then a demon-faced man came down through the opening in the roof, sword in hand. He stabbed the king in the side and put out the candle. Then he was gone through the roof like an eagle.
+Khosrow opened his eyes and knew that he was dying. He was thirsty, and wished to ask Shirin for water. But he thought: “She has not slept for nights. If she sees this, she will weep and never sleep again. Better that I am dead and she is asleep.” So he died without a sound.
+The king’s warm blood woke Shirin. She drew back the cover, gave a cry and wept long. Then she washed the king with rose water and camphor until he shone like light, and dressed him as a king.
+Shiruyeh wanted Shirin for himself, and sent her a secret message: “Mourn for one week; then come to my garden, and I will give you the keys of my treasures.” Shirin boiled with anger, but she quieted him with a promise. Then she gave all that Khosrow had left to the poor, for his soul’s sake.
+In the morning kings carried Khosrow’s coffin, bright with gold and pearls. Behind it came Shirin in yellow and red silk, like a bride, dancing. Everyone thought she was not sad; Shiruyeh thought her heart was his.
+In the tomb Shirin shut the door on the people. She kissed Khosrow’s wound, took him in her arms and died there at his side. Outside they heard her voice: “Soul is joined with soul, and body with body.” The nobles closed the tomb on the two, and wrote that nobody but Shirin has given her life for another. O God, keep this earth fresh, and forgive these two loving friends.
+en>: So bitterly that faithful man gave up his life, and yet he did not wake Shirin from her sleep. “Soul is joined with soul and body with body; the body is free of parting, the soul of judgement.” O God, keep this resting place fresh, and forgive these two loving friends.
+
+== school | l11 | l11:75 l11:76 l11:77
+fa: لیلی و قیس در مکتب
+در میان عرب‌ها بزرگ‌مردی بود، سالار قبیلهٔ عامریان. دارا بود، دست درویشان را می‌گرفت و مهمان را دوست داشت. ولی فرزندی نداشت و خود را چون شمعی بی‌نور می‌دید.
+بسیار دعا کرد، تا سرانجام خدا پسری به او داد، زیبا چون گلی تازه. پدر از شادی در گنجینه را گشود و چنان‌که گل برگ می‌ریزد، زر بخشید. نام پسر را قیس گذاشتند.
+قیس در بازی و شادی بزرگ شد. چون به ده سالگی رسید، زیبایی‌اش بر سر زبان‌ها بود و هر کس او را از دور می‌دید، دعایی بر او می‌خواند. پدر که به دیدار او شاد بود، او را به مکتب فرستاد و به آموزگاری دانا سپرد.
+کودکان از قبیله‌های گوناگون به آن‌جا آمده بودند. هر یک از سر امید یا از بیم، سرگرم درس بود. چند دختر نیز در کنار پسران می‌نشستند. یکی از آنان، از قبیله‌ای دیگر، چشمانی چون آهو داشت، چهره‌ای چون چراغ و گیسویی چون شب. نامش لیلی بود و لیل در زبان عرب یعنی شب.
+قیس او را دید و دل به او داد. در دل لیلی هم مهر جوانه زد. عشق آمد و نخستین جام را به دست هر دو داد. نظامی می‌گوید مستی نخستین جام سخت است و افتادن برای کسی که هرگز نیفتاده، سخت‌تر. از آن پس، همهٔ روز را با هم می‌گذراندند.
+یاران حساب درس را داشتند و این دو حساب مهربانی را. یاران واژه‌ها را می‌آموختند و این دو به زبانی دیگر می‌نوشتند. یاران برگی از دانش می‌خواندند و این دو نفسی به عشق می‌زدند.
+کوشیدند که راز را پنهان کنند و تنها دزدانه به هم نگاه می‌کردند. ولی مشک را بویش رسوا می‌کند و خورشید را نمی‌توان با گل پوشاند. چیزی نگذشت که داستانشان در هر کوچه و بر هر زبانی بود.
+قیس دیگر هیچ‌جا آرام نداشت. آنان که خود هرگز عاشق نشده بودند، نامش را «مجنون» گذاشتند، یعنی دیوانه. آن‌قدر طعنه زدند که لیلی را از مکتب بازداشتند و از چشم او پنهان کردند. لیلی دور از مجنون، اشک چون مروارید می‌ریخت.
+مجنون گرد کوچه و بازار می‌گشت و با چشم گریان سرود می‌خواند. مردم از پیش و پس فریاد می‌زدند: «مجنون! مجنون!» شب‌ها پنهانی به کوی لیلی می‌رفت، در خانه را می‌بوسید و بازمی‌گشت. هنگام رفتن هزار پر داشت و هنگام بازگشت، راهش پر از خار بود.
+en: Layli and Qays at school
+Among the Arabs there lived a great man, the chief of the tribe of Amir. He was rich, he helped the poor, and he loved guests. But he had no child, and he felt like a candle without light.
+He prayed and prayed, until at last God gave him a son, as lovely as a new rose. In his joy the father opened his treasury and gave gold away, as a rose lets fall its petals. They named the boy Qays.
+Qays grew up in play and gladness. When he was ten, everyone spoke of his beauty, and whoever saw him from afar said a prayer over him. His father, happy at the sight of him, sent him to school, to a learned teacher.
+Children of many tribes had come together there, and each was busy with the lesson, out of hope or out of fear. A few girls sat beside the boys. One of them, from another tribe, had eyes like a gazelle, a face like a lamp and hair like the night. Her name was Layli, and in Arabic “layl” means night.
+Qays saw her and gave her his heart, and in Layli’s heart too love began to grow. Love came and handed them both their first cup. The first cup is strong, says Nizami, and the first fall is hard. From then on they spent every day together.
+Their friends were busy with the reckoning of lessons, these two with the reckoning of love. Their friends learned words; these two wrote a different language. Their friends read a page of learning; these two breathed a breath of love.
+They tried to hide their secret, and looked at each other only by stealth. But musk is betrayed by its scent, and no one can cover the sun with clay. Soon their story was in every lane and on every tongue.
+Qays could find no rest. Those who had never fallen in love named him Majnun, the madman. They mocked so much that Layli was taken away from the school and hidden from him. Far from Majnun, she wept tears like pearls.
+Majnun wandered through lanes and markets, singing with tears in his eyes. Before him and behind him people shouted: “Majnun! Majnun!” At night he went in secret to Layli’s street, kissed her door and turned back. Going, he had a thousand wings; coming home, his path was full of thorns.
+en>: Their friends were busy with the reckoning of lessons, these two with the reckoning of love. Their friends put together words of grammar; these two wrote a different language. Their friends read pages of learning; these two breathed the breath of love.
+
+== kaaba | l16 | l16:29 l16:30 l16:35 l16:38
+fa: مجنون در کعبه
+پدر مجنون هر چاره‌ای را آزمود. سرانجام او را به کعبه برد و گفت: «حلقهٔ در را بگیر و از خدا بخواه که تو را از بند این عشق برهاند.»
+مجنون نخست گریست و سپس خندید. از جا جست، حلقه را گرفت و گفت: «می‌گویند از عشق جدا شو؛ این راه دوستی نیست.» از خدا خواست که عشقش را افزون‌تر کند و از عمر او بردارد و بر عمر لیلی بیفزاید.
+پدر شنید و خاموش شد؛ دانست که این درد درمان ندارد.
+en: Majnun at the Kaaba
+Majnun's father had tried every cure. At last he took him to the Kaaba and said: “Take hold of the ring on the door, and ask God to free you from this love.”
+Majnun first wept, then laughed. He sprang up, seized the ring and said: “They tell me to part from love. That is not the way of friendship.” He prayed for more love, not less, and asked God to take the years left to him and add them to Layli's.
+His father heard it and was silent. He knew that this pain had no cure.
+en>: Love is the food I live on; if love dies, I die. My nature was brought up by love; let nothing but love be my fate. Though I am drunk with the wine of love, make me more in love than I am. Whatever is left of my life, take it, and add it to the life of Layli.
+
+== gazelles | l25 | l25:12 l25:16 l25:35
+fa: مجنون و آهوان
+در بیابان، مجنون دید که چند آهو در دام صیادی افتاده‌اند و صیاد می‌خواهد خونشان را بریزد. گفت: «به رسم میزبانی، این‌ها را به من ببخش. نمی‌بینی چشمشان به چشم یار می‌ماند؟»
+صیاد گفت: «دو ماه است که در پی این شکارم و خانه‌ای پر از نان‌خور دارم. اگر دلت می‌سوزد، بخرشان.» مجنون از اسب پیاده شد، آن را به صیاد داد و پیاده ماند.
+چشم سیاه آهوان را بوسید و رهایشان کرد.
+en: Majnun and the gazelles
+In the desert Majnun came upon gazelles caught in a snare, and the hunter ready to shed their blood. “I am your guest,” he said. “Give them to me. Do you not see that their eyes are like the eyes of my beloved?”
+“I have been after them for two months,” said the hunter, “and I have a houseful to feed. If you are sorry for them, buy them.” Majnun got down from his horse, gave it to the hunter, and was left on foot.
+He kissed the dark eyes of the gazelles and set them free.
+en>: Why make a frightened thing lifeless? Every created being has a soul. Are its eyes not like the eyes of the beloved? Is its face not like the new spring? If this eye is not the eye of my love, it is a keepsake of that dark eye.
+
+== tent | l27 | l27:20 l27:21 l27:29
+fa: پیرزن و زنجیر
+مجنون پیرزنی را دید که مردی را با طناب و زنجیر می‌کشید. پیرزن گفت: «او زندانی نیست. هر دو تهی‌دستیم؛ در بند می‌گردانمش تا مردم چیزی بدهند و با هم نیم کنیم.»
+مجنون در پایش افتاد: «زنجیر را بر گردن من بگذار. هرچه گرد آید همه از آنِ تو.» پیرزن او را از خیمه‌ای به خیمهٔ دیگر برد. مجنون می‌خواند، نام لیلی را می‌گفت، سنگ می‌خورد و می‌رقصید.
+سرانجام به خیمهٔ لیلی رسیدند. مجنون بر خاک نشست و چون ابر بهار گریست.
+en: The old woman and the chain
+Majnun saw an old woman leading a man by a rope and chain. “He is no prisoner,” she told him. “We are both poor. I lead him about in fetters so that people give us something, and we share it.”
+Majnun fell at her feet. “Put the chain on me instead, and keep everything we are given.” So she led him from tent to tent. He sang, he called the name of Layli, stones were thrown at him, and he danced.
+At last they came to the tent of Layli. Majnun sat down in the dust and wept like a spring cloud.
+en>: Put this chain and rope and fetter on me, and not on this companion. I am the one distraught and wretched; he does not deserve the bonds, I do. He said “Layli”, and was struck by a stone; and struck by stones, he danced.
+
+== animals | l33 | l33:24 l33:25 l33:50
+fa: مجنون و ددان
+مجنون پس از سوگ پدر، آوارهٔ کوه و دشت شد. روزی از سرزمین لیلی می‌گذشت و کاغذی دید که بر آن دو نام را کنار هم نوشته بودند: لیلی، مجنون. با ناخن نام لیلی را تراشید و تنها نام خود را گذاشت.
+پرسیدند: «چرا او گم شد و تو ماندی؟» گفت: «از ما دو تن یک نام بس است. اگر عاشق را بکاوند، معشوق از درون او پیدا می‌شود. بهتر است او مغز باشد و من پوست، تا چهرهٔ دوست را بپوشانم.»
+این را گفت و به بیابان رفت، دور از سرزنش مردم. خوراکش ریشهٔ گیاهان بود. جانوران شتابان به خدمتش آمدند: شیر و گوزن و گرگ و روباه. مجنون چون سلیمان، پادشاه آنان شد و پر عقاب سایبانش بود.
+در کنار او ددان خوی ددی را از یاد بردند. گرگ دیگر به میش زور نمی‌گفت و شیر پنجه از گور برداشت. سگ با خرگوش آشتی کرد و بچه‌آهو از شیر ماده شیر خورد.
+هر گاه می‌خواست بخوابد، روباه با دم خود زمین را می‌رفت و آهو می‌دوید تا پایش را بمالد. مجنون سر بر ران گوزن می‌گذاشت. شیر چون نگهبانی شمشیر به دست، کنارش زانو می‌زد و گرگ پاس می‌داد.
+مردم از ددان می‌ترسیدند و هیچ‌کس بی‌اجازهٔ او نزدیک نمی‌شد. ولی اگر او کسی را می‌خواند، هیچ ددی یارای آزارش را نداشت. هر روز رهگذری برایش خوراک می‌آورد. او اندکی می‌خورد و باقی را به جانوران می‌داد. نظامی می‌گوید نیکی، آزادگان را بنده می‌کند.
+نظامی این‌جا داستانی می‌آورد. در مرو شاهی بود که چند سگ درنده در زنجیر داشت و بر هر که خشم می‌گرفت، او را پیش سگ‌ها می‌انداخت. جوانی از نزدیکان شاه ترسید که روزی نوبت او برسد. پس هر روز گوسفندی برای سگ‌ها برد، تا با او رام شدند.
+روزی شاه بر او خشم گرفت و فرمود او را دست‌بسته پیش سگ‌ها بیندازند. سگ‌ها او را شناختند، دم تکان دادند و سر بر دست‌های خود، گردش نشستند. بامداد شاه پشیمان شد. سگبان آمد و گفت: «این جوان آدمی نیست، فرشته است. بیا و ببین!»
+شاه گریان پوزش خواست و راز را پرسید. جوان گفت: «به این سگ‌ها چند لقمه دادم و مرا نیازردند. ده سال به تو خدمت کردم و پاداشم این بود. سگ دوست شد و تو نشدی.» مجنون نیز با خوراکی که به ددان داد، گرد خود دژی ساخت.
+en: Majnun among the animals
+After he had mourned his father, Majnun wandered over mountain and plain. One day, passing through Layli’s country, he saw a paper on which two names were written side by side: Layli, Majnun. With his nail he scratched out Layli’s name and left only his own.
+“Why is she gone, and you are still there?” people asked. “One name is enough for two,” he said. “Dig into the lover, and you find the beloved. Let her be the kernel and me the shell, to cover the face of my friend.”
+So he went into the wilderness, away from people’s taunts, and lived on the roots of plants. The animals came running to serve him: lion and stag, wolf and fox. Like Solomon he was their king, and the eagle’s wing gave him shade.
+Near him the wild beasts forgot their wildness. The wolf no longer troubled the ewe, and the lion took its claws from the wild ass. The hound made peace with the hare, and the fawn drank the milk of the lioness.
+When he wished to sleep, the fox swept the ground with its tail, and the gazelle ran to rub his feet. He laid his head on the flank of the stag. The lion knelt by him like a guard with a drawn sword, and the wolf kept watch.
+People feared the beasts, and no one came near without his leave. But if he called someone, no beast dared to do harm. Every day a traveller brought him food; he ate a little and gave the rest to the animals. Kindness, says Nizami, makes the free into servants.
+Here Nizami tells a story. A king in Merv kept savage dogs on chains, and threw to them anyone who angered him. A young man at court feared his own turn, so every day he took the dogs a sheep, until they were tame with him.
+One day the king was angry with him, and had him bound and thrown to the dogs. They knew him, wagged their tails, and sat round him with their heads on their paws. In the morning the king was sorry. The keeper came and said: “This is no man, but an angel. Come and see!”
+Weeping, the king begged his pardon and asked how it could be. “I gave these dogs a few bites, and they did not hurt me,” said the young man. “I served you ten years, and this was my reward. The dogs became my friends; you did not.” Majnun too, with the food he gave, built a fortress round himself.
+en>: The wolf had lost its power over the ewe, the lion had lifted its claw from the wild ass. The hound had made peace with the hare; the fawn drank the milk of the lioness. Kindness gives comfort to all people; it makes the free into servants.
+
+== palms | l41 | l40:65 l40:66 l40:71
+fa: دیدار در نخلستان
+لیلی را به ابن‌سلام داده بودند، ولی دلش با مجنون بود. به یاری پیرمردی، دیداری در نخلستان ساختند.
+لیلی آمد، ولی ده گام مانده به او ایستاد و گفت: «اگر پیش‌تر بروم می‌سوزم. از او بخواه که از دور برایم شعر بخواند.» مجنون از هوش رفته بود. چون به خود آمد، غزلی خواند و باز به بیابان گریخت.
+این دو بیش از یک آواز از هم نخواستند.
+en: The meeting in the palm grove
+Layli had been given to Ibn Salam, but her heart was with Majnun. With the help of an old man they arranged a meeting in a palm grove.
+Layli came, and stopped ten steps away. “If I go nearer, I shall burn,” she said. “Ask him to recite to me from there.” Majnun had fainted. When he came to himself he sang her a poem, and then he fled back into the desert.
+The two asked no more of each other than a song.
+en>: I burn like the candle; if I go a little nearer, I shall be consumed. One step more would be ruin, and in the faith of love it is a fault. Let him sing the verses and I shall listen; let him bring the wine and I shall drink.
+
+== layli-death | l44 | l44:85 l44:99 l44:101
+fa: خزان لیلی
+پاییز رسید، برگ‌ها ریخت و لیلی بیمار شد. راز سال‌ها را به مادر گفت و خواست که او را چون عروس بیارایند و به خاک بسپارند. گفت: «مجنون بر سر خاکم خواهد آمد. او را خوار مدار؛ من عزیزش داشته‌ام، تو هم عزیزش بدار.»
+سپس نام یار را برد و جان داد.
+مجنون که شنید، چون ابری خروشان بر سر گورش آمد، بر خاکش پیچید و گفت: «ای گل خزان‌رسیده، در تاریکی این مغاک چونی؟»
+en: Layli's autumn
+Autumn came, the leaves fell, and Layli lay ill. She told her mother the secret of all those years, and asked to be dressed as a bride and laid in the earth. “Majnun will come to my grave,” she said. “Do not despise him. I held him dear; hold him dear as well.”
+Then she named her friend, and died.
+When Majnun heard, he came to her grave like a cloud of thunder, clung to the earth and said: “O flower touched by autumn, how are you in the darkness of this pit?”
+en>: How are you, after the hurt of the dust? How are you, in the darkness of this pit? If your form is hidden from me, your nature is within my soul. If your image has gone from among us, my grief for you stays for ever.
+
+== grave | l45 | l45:58 l45:59
+fa: آرامگاه دو دلداده
+مجنون بر گور لیلی ماند تا آن‌که روزی «ای دوست» گفت و جان داد. جانوران گردش را گرفتند و تا یک سال نگذاشتند کسی نزدیک شود. مردم از دور می‌پنداشتند که او هنوز نشسته است.
+چون ددان رفتند، از مجنون جز استخوانی نمانده بود. خویشانش گریستند و او را در کنار لیلی به خاک سپردند، و آن گور، زیارتگاه دلدادگان شد.
+en: The grave of the two lovers
+Majnun stayed at Layli's grave, until one day he said “O friend” and died. The animals closed round him, and for a year they let nobody come near. From a distance people thought that he was still sitting there.
+When the animals had gone, only bones were left of Majnun. His kinsmen wept over him and buried him beside Layli, and the grave became a place of pilgrimage for lovers.
+en>: They fell asleep in peace until the resurrection, and blame was gone from their road. In this world they had kept one vow; in that world they sleep in one cradle.
+
+== khavarnaq | h9 | h9:67 h9:69
+fa: کاخ خورنق
+بهرام را در کودکی به نعمان، شاه عرب، سپردند. نعمان برای او کاخی خواست و سنمار، معمار نام‌آور رومی، خورنق را ساخت؛ کاخی که در روز سه رنگ می‌گرفت: کبود، سپید و زرد.
+نعمان پاداشی بیش از امید به او داد. سنمار شاد شد و گفت: «اگر می‌دانستم چنین می‌بخشی، کاخی بهتر می‌ساختم.» نعمان ترسید که برای شاهی دیگر بهتر از این بسازد و فرمود از بام کاخ به زیرش اندازند.
+همان بنایی که سنمار برافراشته بود، مرگ او شد.
+en: The palace of Khavarnaq
+As a child Bahram was put in the care of Noman, king of the Arabs. Noman wanted a palace for him, and Semnar, a famous builder from Rum, made Khavarnaq, which changed its colour three times a day: blue, white and gold.
+Noman gave him more than he had hoped for. Happy, Semnar said: “Had I known you would be so generous, I would have built you a better one.” Then Noman feared that he might build it for another king, and had him thrown from the roof.
+The very walls he had raised were the death of Semnar.
+en>: He knew nothing of his own fall, when he built that house a hundred yards too high. Raise your throne only so high that you are not broken if you fall from it.
+
+== dragon | h12 | h12:38 h12:52
+fa: بهرام و اژدها
+بهرام جوان در پی گورخری تاخت. گورخر گریخت و او را تا دهانهٔ غاری کشاند که اژدهایی بر در آن خفته بود. بهرام دانست که گورخر دادخواه است: اژدها کره‌اش را خورده بود.
+دو تیر در دو چشم اژدها نشاند و آن را کشت و کره را در شکمش یافت. گورخر پیش رفت و به غار خزید، و بهرام در پی آن گنجی بزرگ یافت که اژدها بر آن خفته بود.
+بیشتر گنج را بخشید.
+en: Bahram and the dragon
+Young Bahram was chasing a wild ass. It fled before him and led him to the mouth of a cave where a dragon lay asleep. Then he understood that the animal was asking for justice: the dragon had eaten its foal.
+He put an arrow into each of the dragon's eyes and killed it, and found the foal in its belly. The wild ass went ahead into the cave, and following it Bahram found a great treasure that the dragon had been guarding.
+Most of it he gave away.
+en>: Here am I, and justice for the wild ass; I do not fear for my life, come what may! Before God he bent his back like a hoop: he had killed the dragon, and the dragon had not killed him.
+
+== crown | h18 | h18:27 h18:28
+fa: تاج در میان دو شیر
+چون یزدگرد، پدر بهرام، درگذشت، بزرگان ایران ستم‌هایش را به یاد آوردند. گفتند: «بهرام در بیابان و میان عرب‌ها بزرگ شده است؛ از کار ایران چه می‌داند؟» پیری خردمند را برگزیدند و تاج را بر سر او گذاشتند.
+بهرام شنید که بیگانه‌ای به جای پدرش نشسته است. نخست سوگواری کرد. سپس با لشکری پولادپوش از یمن به راه افتاد. ولی با خود گفت: «اول با خرد پیش می‌روم. نرمی کلید کار است.»
+بزرگان نامهٔ شاه تازه را برایش آوردند. نوشته بود: «خوش به حال تو که شکار و باده و آواز داری. من شب و روز غم کار مردم را می‌خورم. تاج میراث توست، ولی مردم از ستم پدرت رنجیده‌اند و تو را نمی‌خواهند.»
+بهرام از خشم به جوش آمد، ولی شتاب نکرد و اندیشید. آن‌گاه گفت: «پدرم کسی دیگر بود و من کسی دیگرم. صبح روشن از شب به دنیا می‌آید و لعل پاک از سنگ. مرا به گناهی که نکرده‌ام نگیرید.»
+پیرترین موبد برخاست و گفت: «جای تاج بر سر توست، ولی ما با شاه تازه پیمان بسته‌ایم. نشانه‌ای باید تا ما را از این سوگند آزاد کند.» بهرام گفت: «پس تاج را میان دو شیر گرسنه بگذارید. هر که آن را بردارد، شاه است.»
+شاه پیر چون این شرط را شنید، تاج را از سر برداشت و پایین تخت نشست. گفت: «زنده از تخت پایین بیایم بهتر است تا میان دو شیر کشته شوم.» ولی بزرگان گفتند: «شرط را به جا می‌آوریم. اگر بهرام بترسد، تخت از آن توست.»
+بامداد دیگر، دو شیر مردم‌خوار را در میدان رها کردند و شیربانی دلیر تاج را میان آن دو گذاشت. تاج زرین مانند ماهی بود در کام دو اژدها. شیرها دم بر زمین می‌کوفتند و از بیم آن‌ها هیچ‌کس نزدیک نمی‌شد.
+بهرام بیست‌ودو ساله بود و تا آن روز صد شیر کشته بود. دامن قبا را به کمر زد و چون باد پیش رفت. بانگی بر شیرها زد و تاج را از میانشان ربود. شیرها با چنگالی چون دشنه و دندانی چون تیغ به او حمله کردند. بهرام سر هر دو را زیر پا افکند.
+آن‌گاه تاج را بر سر گذاشت و بر تخت نشست. بخت خوش چنین چهره نشان می‌دهد. او تاجش را از میان دو شیر برد و روباه‌ها را از تخت پایین آورد.
+en: The crown between two lions
+When Yazdegerd, the father of Bahram, died, the nobles of Iran remembered his cruelty. “Bahram grew up in the desert, among the Arabs,” they said. “What does he know of ruling Iran?” They chose a wise old man and put the crown on his head.
+Bahram heard that a stranger was sitting in his father’s place. First he mourned. Then he set out from Yemen with an army clad in steel. Yet he told himself: “I will begin with wisdom. Gentleness is the key.”
+The nobles brought him a letter from the new king. “Lucky you,” it said, “with your hunting, your wine and your songs. Day and night I carry the people’s cares. The crown is yours by birth, but your father’s cruelty has hurt the people, and they do not want you.”
+Bahram boiled with anger, but he did not hurry; he thought first. Then he said: “My father was one man, and I am another. Bright morning is born from the night, and the pure ruby from stone. Do not blame me for what I have not done.”
+The oldest priest stood up. “The crown belongs on your head,” he said. “But we have sworn an oath to the new king. We need a sign that will set us free from it.” Bahram answered: “Then put the crown between two hungry lions. Whoever takes it is king.”
+When the old king heard this, he took off the crown and sat down below the throne. “Better to come down alive,” he said, “than to be killed between two lions.” But the nobles said: “We will keep to the test. If Bahram is afraid, the throne is yours.”
+The next morning two man-eating lions were let loose on the field, and a brave keeper laid the crown between them. It was like a moon in the jaws of two dragons. The lions beat the ground with their tails, and no one dared to come near.
+Bahram was twenty-two years old, and he had already killed a hundred lions. He tucked up his robe, went forward like the wind, shouted, and snatched the crown. The lions sprang at him with claws like daggers and teeth like swords. He threw both of them down under his feet.
+Then he put the crown on his head and went up to the throne; thus does good fortune show its favour. He had taken his crown from between two lions, and he brought the foxes down from the throne.
+en>: He put the crown on his head and went up to the throne; thus does good fortune show its favour. That he took his crown from between two lions brought the foxes down from the throne.
+
+== fitna | h21 | h20:39 h21:72
+fa: فتنه و گاو
+بهرام در دشت گورخر شکار می‌کرد. کنیزی به نام فتنه همراهش بود؛ چالاک و خوش‌آواز. او چنگ می‌زد و شاه تیر می‌انداخت. وقتی می‌خواند، پرنده از آسمان فرود می‌آمد.
+شاه گورخرهای بسیاری زد، ولی فتنه از روی ناز هیچ ستایشی نکرد. شاه گفت: «شکار ما به چشمت نمی‌آید؟ گورخری دیگر می‌آید. بگو تیر را به کجایش بزنم.» فتنه گفت: «سر این گورخر را به سمش بدوز.»
+شاه نخست مهره‌ای به گوش گورخر انداخت. حیوان سمش را بالا برد تا گوشش را بخاراند. همان دم تیر شاه رسید و سم و گوش را به هم دوخت. شاه پرسید: «چه می‌گویی؟» فتنه گفت: «شاه این کار را بسیار کرده است. این از تمرین است، نه از زور.»
+شاه خشمگین شد و او را به سرهنگی سپرد تا بکشد. فتنه با چشم گریان گفت: «چند روز صبر کن و به شاه بگو که مرا کشته‌ای. اگر شاد شد، خونم حلالت باد. اگر غمگین شد، هم تو در امانی و هم من.» یک هفته بعد، شاه خبر را شنید و اشک در چشمش آمد.
+سرهنگ در دهی دور، کوشکی بلند با شصت پله داشت و فتنه را آن‌جا پنهان کرد. در همان روزها گوساله‌ای به دنیا آمد. فتنه هر روز آن را بر دوش می‌گرفت و پله پله بالا می‌برد. گوساله گاوی شش‌ساله شد و او هنوز آن را می‌برد. هر چه گاو سنگین‌تر می‌شد، زور او هم بیشتر می‌شد.
+روزی فتنه گوهرهایش را به سرهنگ داد و گفت: «این‌ها را بفروش و بزمی آماده کن. وقتی شاه به شکار آمد، او را مهمان کن.» سرهنگ گوهرها را نگرفت و از گنج خود بزمی شاهانه آراست. شاه آمد و مهمان او شد.
+شاه به سرهنگ گفت: «تو شصت سال داری؛ از این شصت پله چگونه بالا می‌آیی؟» سرهنگ گفت: «از من عجیب نیست. عجیب دختری است نازک‌اندام که گاوی چون کوه را بر دوش تا این‌جا می‌آورد.» شاه انگشت به دندان گزید و گفت: «تا با چشم خود نبینم، باور نمی‌کنم.»
+فتنه روبند زد و گاو را بر دوش تا پیش تخت شاه بالا آورد. شاه از جا پرید. سپس گفت: «این از زور نیست. سال‌ها کم‌کم تمرین کرده‌ای.» فتنه تعظیم کرد و گفت: «شاه تاوانی بزرگ بدهکار است. گاو از تمرین است و گورخر نه؟»
+شاه او را شناخت. روبند را کنار زد، گریست و پوزش خواست. فتنه گفت: «آن روز نستودم تا چشم بد به شاه نرسد.» این سخن به دل شاه نشست. سرهنگ را فرمانروای ری کرد. موبدان را خواند و با فتنه پیمان زناشویی بست.
+en: Fitna and the ox
+Bahram was hunting wild asses on the plain. With him rode a slave girl named Fitna, quick and sweet-voiced. She played the harp while the king shot his arrows. When she sang, birds came down out of the sky.
+The king hit many wild asses, but Fitna teased him and gave no word of praise. “Is our hunting nothing in your eyes?” he said. “There comes another. Tell me where to hit it.” Fitna said: “Pin its head to its hoof.”
+First the king shot a pellet at the animal’s ear. It lifted its hoof to scratch, and at once his arrow pinned hoof and ear together. “What do you say?” he asked. “The king has done this often,” she said. “It is practice, not strength.”
+The king was furious and gave her to an officer to be killed. “Wait a few days,” Fitna said in tears, “and tell him I am dead. If he is glad, you may take my life. If he is sad, we are both safe.” A week later the king heard the news, and his eyes filled with tears.
+In a far village the officer had a tall house with sixty steps, and there he hid her. In those days a calf was born. Every day Fitna carried it up on her shoulders, step by step. The calf became an ox of six years, and still she carried it. As the ox grew heavier, she grew stronger.
+One day Fitna gave the officer her jewels. “Sell these and prepare a feast,” she said. “When the king comes hunting, invite him.” He would not take the jewels, and paid for a royal feast himself. The king came.
+“You are sixty,” said the king. “How do you climb these sixty steps?” “That is no wonder,” said the officer. “The wonder is a slender girl who brings an ox like a mountain up here on her shoulders.” The king bit his finger. “I will not believe it until I see it,” he said.
+Fitna put on a veil and carried the ox up to the king. He leapt to his feet. Then he said: “This is not strength. You have practised for years, little by little.” Fitna bowed. “The king owes a great debt,” she said. “Is the ox practice, and the wild ass not?”
+The king knew her then. He drew back the veil, wept, and begged her pardon. “I gave no praise that day,” she said, “to keep the evil eye from you.” Her words went to his heart. He made the officer lord of Rey, called the priests, and married Fitna.
+en>: Whatever a man has practised, he can do, however hard it may be. She said: “The king owes a great debt: is the ox practice, and the wild ass no practice?”
+
+== black | h26 | h26:484 h26:485
+fa: گنبد سیاه: شهر سیاه‌پوشان
+شنبه، روز کیوان، بهرام سیاه پوشید و مهمان شاهدخت هند شد. او از شاهی بخشنده گفت که از هر مسافر سرگذشتش را می‌پرسید. روزی شاه ناپدید شد. چون بازگشت، سر تا پا سیاه پوشیده بود و کسی نپرسید چرا.
+شبی شاه رازش را به کنیزی مهربان گفت: «روزی مسافری آمد که سراپا سیاه پوشیده بود. بسیار خواهش کردم تا گفت در چین شهری هست که مردمش چون ماه زیبا هستند و همه سیاه می‌پوشند.»
+شاه دیگر آرام نداشت. تخت را رها کرد و آن شهر را پیدا کرد. یک سال پرسید و هیچ‌کس پاسخی نداد. سرانجام با قصابی خوش‌خو دوست شد و آن‌قدر به او هدیه داد که مرد گفت: «هر چه بخواهی، می‌کنم.»
+شب که شد، قصاب او را به ویرانه‌ای برد. سبدی آن‌جا بود، بسته به ریسمان. گفت: «در این سبد بنشین تا بدانی چرا سیاه می‌پوشیم.» سبد چون پرنده‌ای به هوا رفت و بر سر برجی بلند ایستاد. شاه میان زمین و آسمان ماند. از ترس خدا را خواند.
+پرنده‌ای چون کوه آمد، بر برج نشست و خوابید. سحرگاه که بال گشود، شاه پای او را گرفت. پرنده تا نیم‌روز پرواز کرد. چون به زمین نزدیک شد، شاه دستش را رها کرد و میان گل‌ها افتاد. چمنی بود که پای هیچ آدمی به آن نرسیده بود، با چشمه‌هایی چون گلاب و ماهی‌هایی چون سکهٔ نقره.
+شب، باد راه را روفت و ابر بر آن باران پاشید. آن‌گاه هزاران پری با شمع‌هایی آمدند و بانویشان چون خورشید در میان آنان بود. بانو کسی را دنبال آن غریبه فرستاد و گفت: «تو مهمان منی و مهمان را باید گرامی داشت»، و او را کنار خود بر تخت نشاند.
+تا سحر ساز و آواز بود. روز همه رفتند و شب باز آمدند. شاه دل به بانو باخت. بانو تنها یک چیز از او خواست: شکیبایی.
+شب‌های بسیار به خوشی گذشت، ولی شبی شاه تاب نیاورد. بانو گفت: «فردا شب گنج از آن توست. امشب تنها یک شب است، یک سال نیست.» شاه گوش نکرد. بانو گفت: «پس یک لحظه چشمت را ببند.» شاه چشم بست و چون گشود، در همان سبد نشسته بود.
+قصاب او را در آغوش گرفت و گفت: «اگر صد سال می‌گفتم، باور نمی‌کردی.» شاه پارچه‌ای سیاه خواست و همان شب راه خانه را در پیش گرفت. از آن پس، در سوگ آنچه از شتاب از دست داده بود، سیاه پوشید.
+en: The black dome: the city of the wearers of black
+On Saturday, the day of Saturn, Bahram dressed in black and was the guest of the princess of India. She told of a generous king who asked every traveller for his story. One day the king vanished. When he came back, he was in black from head to foot, and nobody asked him why.
+One night he told his secret to a kind slave girl. “A traveller came, all in black. I begged him, until he said that there is a city in China whose people are as fair as the moon, and all of them wear black.”
+The king had no more peace. He left his throne and found that city. For a year he asked, and nobody answered. At last he made friends with a gentle butcher, and gave him so many gifts that the man said: “I will do whatever you wish.”
+At night the butcher took him to a ruin, where a basket was tied to a rope. “Sit in it,” he said, “and you will know why we wear black.” The basket flew up like a bird to the top of a high tower. There the king hung, calling on God.
+A bird like a mountain settled on the tower and slept. At dawn, when it spread its wings, the king seized its leg. It flew until noon. Near the ground he let go, and fell among flowers. It was a meadow no human had seen, with springs like rosewater and fish like silver coins.
+At night the wind swept the path and a cloud sprinkled it with rain. Then thousands of fairies came with candles, and among them, like the sun, their queen. She sent for the stranger. “You are my guest,” she said, “and a guest must be honoured.” And she seated him beside her on the throne.
+There was music until dawn. By day they all went away, and at night they came again. The king lost his heart to the queen. She asked only one thing of him: patience.
+Many nights passed in joy, but one night he could not wait. “Tomorrow night the treasure is yours,” she said. “Tonight is only a night, not a year.” He would not listen. “Then close your eyes for a moment,” she said. He closed them, opened them, and was sitting in the basket.
+The butcher took him in his arms. “If I had told you for a hundred years,” he said, “you would not have believed me.” The king asked for a black cloth and set out for home that same night. From then on he wore black, in mourning for what his haste had lost.
+en>: For one more night be content with the hope of the treasure; tomorrow night empty the treasury. To wait one night is not impossible: tonight is only a night, not a year.
+
+== yellow | h27 | h27:91 h27:107
+fa: گنبد زرد: شاهی که کنیز می‌خرید
+یکشنبه، روز خورشید، بهرام زرد پوشید. شاهدخت روم از شاهی گفت که کنیزان بسیار می‌خرید، ولی پیرزنی حیله‌گر با ستایش‌های دروغ آنان را مغرور می‌کرد و هیچ‌یک نمی‌ماند.
+سرانجام کنیزی خرید که راستگو و مهربان بود، ولی نزدیکی نمی‌پذیرفت. شاه داستان سلیمان و بلقیس را گفت که کودک بیمارشان تنها با گفتن سخن راست درمان شد، و از او هم راستی خواست.
+کنیز گفت: «زنان خاندان ما هنگام زادن می‌میرند؛ از مرگ می‌ترسم.» راستی میان آن دو را گشود و سرانجام به کام هم رسیدند.
+en: The yellow dome: the king who bought slave girls
+On Sunday, the day of the sun, Bahram wore yellow. The princess of Rum told of a king who bought many slave girls, but a scheming old woman turned their heads with false praise, and none of them stayed.
+At last he bought one who was truthful and kind, yet kept him at a distance. The king told her of Solomon and Bilqis, whose sick child could be healed only when each spoke a true word, and he asked the truth of her.
+“The women of my family die in childbirth,” she said. “I am afraid.” The truth opened the door between them, and in the end they were happy together.
+en>: If your answer is true, my affairs will stand as straight as you do. Know that by a true story the suffering of this child can be ended.
+
+== green | h28 | h28:207 h28:251
+fa: گنبد سبز: بشر و ملیخا
+دوشنبه، روز ماه، بهرام سبز پوشید. شاهدخت خوارزم از بشر پرهیزگار گفت. روزی باد روبند زنی را کنار زد و بشر دل باخت. از بیم لغزش، به زیارت بیت‌المقدس رفت.
+در راه بازگشت، ملیخا با او همسفر شد؛ مردی که دربارهٔ همه‌چیز لاف می‌زد و به همه بدگمان بود. در بیابان به خمی پر از آب رسیدند. ملیخا برای شستن تن در آن پرید؛ چاهی ژرف بود و او در آن غرق شد.
+بشر او را به خاک سپرد و دارایی‌اش را به خانه‌اش برد. همسر ملیخا راستی و پاکی او را دید و خود را به همسری به او پیشنهاد کرد. چون روبند برداشت، همان زن بود.
+en: The green dome: Bishr and Malikha
+On Monday, the day of the moon, Bahram wore green. The princess of Khwarazm told of Bishr the pious. One day the wind blew aside a woman's veil, and Bishr lost his heart. Afraid of doing wrong, he went on pilgrimage to Jerusalem.
+On the way home he was joined by Malikha, a man who boasted of knowing everything and thought ill of everyone. In the desert they found what seemed a jar of water set in the ground. Malikha jumped in to bathe; it was a deep well, and he drowned.
+Bishr buried him and carried his belongings to his house. The widow saw how honest he was, and offered him her hand. When she lifted her veil, she was the same woman.
+en>: A good man is not one who carries off the honey of a bee. Green is the health of the sown field, and green is what adorns the angels.
+
+== red | h29 | h29:131 h29:133
+fa: گنبد سرخ: بانوی حصاری
+سه‌شنبه، روز بهرام (مریخ)، شاه سرخ پوشید. شاهدخت اسلاو از دختر دانای شاه روس گفت که بر کوهی دژی ساخت و طلسم‌هایی بر راهش نهاد. نقش خود را بر دروازهٔ شهر آویخت: هر که مرا می‌خواهد، از این راه بیاید. سرهای بسیاری بر باد رفت.
+شاهزاده‌ای نزد حکیمی در غاری رفت، دانش آموخت و به یاد کشتگان سرخ پوشید. طلسم‌ها را یکی‌یکی شکست و در دژ را یافت.
+آخرین آزمون بی‌سخن بود: دختر دو مروارید فرستاد و او سه تا بر آن افزود؛ عمر دو روز است، و اگر پنج روز هم باشد زود می‌گذرد. پاسخ‌ها همه درست بود و پیوند بستند.
+en: The red dome: the lady of the fortress
+On Tuesday, the day of Mars, the king wore red. The Slavic princess told of a learned daughter of the king of the Rus, who built a fortress on a mountain and set talismans along the path. She hung her portrait on the city gate: whoever wants me must come this way. Many lost their heads.
+A prince went to a sage in a cave, studied, and put on red in memory of the dead. One by one he broke the talismans, and he found the hidden gate.
+The last test was without words. She sent him two pearls, and he added three: life lasts two days, and even if it were five, it would soon be over. Every answer was right, and they were married.
+en>: When someone takes things too hard, the order of their work falls apart. Play your tune to the music of the world: hold things lightly, and throw boldly.
+
+== turquoise | h30 | h30:442 h30:443
+fa: گنبد پیروزه: ماهان و دیوان
+چهارشنبه، روز تیر، بهرام پیروزه‌ای پوشید. شاهدخت مغرب از ماهان گفت، جوانی مصری و زیبا. شبی مهتابی، ماهان در باغ دوستان مست شد. کسی به چهرهٔ شریکش پیش آمد و گفت: «سودی بزرگ آورده‌ام. بیا تا آن را به شهر ببریم.»
+ماهان شادمان به دنبالش رفت. رفتند و رفتند. چون خروس خواند، شریک ناپدید شد. ماهان خوابید و نیم‌روز میان غارها بیدار شد. در هر غار ماری بود.
+شب دیگر، مرد و زنی پیدا شدند. مرد گفت: «آن شریک دیو بود. ما نگهدارت هستیم.» ولی با بانگ خروس آن دو هم ناپدید شدند. شب سوم سواری آمد و گفت: «آن دو غول بودند. بر این اسب بنشین و دنبال من بیا.»
+به دشتی رسیدند پر از دیو، با شاخ و خرطوم و آتشی در دست. دیوها می‌رقصیدند. اسب ماهان هم به رقص آمد. ماهان نگاه کرد و دید بر اژدهایی هفت‌سر نشسته است! اژدها تا سحر او را به هر سو کشید، بر زمین انداخت و رفت.
+ماهان از بیابانی سرخ چون خون گذشت. شب به چاهی با هزار پله رفت و خوابید. چون بیدار شد، نوری دید به اندازهٔ یک سکه. نور ماه بود که از سوراخی می‌تابید. با ناخن سوراخ را گشاد کرد و به باغی چون بهشت رسید.
+پیر باغبان گمان کرد دزد است. چون سرگذشتش را شنید، گفت: «من فرزندی ندارم. پسر من باش و این باغ از آن تو.» او را بالای درخت صندل فرستاد. گفت: «تا نیامده‌ام پایین نیا. با هیچ‌کس سخن نگو. تنها امشب بیدار و هشیار باش.»
+آن‌گاه هفده دختر چون ماه با شمع آمدند، آواز خواندند و سفره چیدند. زیباترین آنان کسی را دنبال ماهان فرستاد. ماهان پند پیر را از یاد برد و پایین آمد و او را بوسید. ناگهان دید عفریتی است با دندان گراز. گفت: «لب همان لب است؛ چرا دیگر نمی‌بوسی؟»
+ماهان تا سپیده فریاد کشید. با بانگ خروس همه رفتند. از باغ جز خار و استخوان نمانده بود. ماهان از ته دل توبه کرد. خود را در آبی پاک شست، رو بر خاک نهاد و گفت: «ای راهنما، راه را به من نشان بده.»
+چون سر برداشت، سبزپوشی دید. گفت: «من خضرم. دستت را به من بده، چشم ببند و باز کن.» ماهان چشم بست و گشود و خود را در همان باغ نخستین دید. دوستانش در سوگ او کبود پوشیده بودند. او نیز کبود پوشید، به رنگ آسمان.
+en: The turquoise dome: Mahan and the demons
+On Wednesday, the day of Mercury, Bahram wore turquoise. The princess of the Maghreb told of Mahan, a handsome young Egyptian. One moonlit night he had drunk too much in a friend’s garden. Someone with the face of his partner came and said: “I have brought a great profit. Come with me to town.”
+Mahan followed him gladly. They walked and walked. When the cock crowed, the partner vanished. Mahan fell asleep, and woke at noon among caves, and in every cave was a snake.
+The next night he met a man and a woman. “That was a demon,” said the man. “We will guard you.” At cockcrow they vanished too. On the third night came a rider. “Those two were ghouls,” he said. “Mount this horse and follow me.”
+They came to a plain full of dancing demons, with horns and trunks and fire in their hands. Mahan’s horse danced too. He looked down: he was sitting on a dragon with seven heads! It dragged him about until dawn, threw him to the ground and was gone.
+Mahan crossed a desert as red as blood. At nightfall he went down a pit with a thousand steps and slept. He woke and saw a light the size of a coin: the moon, shining through a hole. With his nails he widened it, and came out into a garden like paradise.
+The old gardener took him for a thief, but when he heard his story he said: “I have no child. Be my son, and this garden is yours.” He sent him up a sandalwood tree. “Do not come down until I return,” he said. “Speak to no one. Only tonight you must beware.”
+Then seventeen girls like moons came with candles, sang, and laid a feast. The loveliest sent for Mahan. He forgot the old man’s advice, came down and kissed her. Suddenly he saw a monster with the tusks of a boar. “The lips are the same lips,” it said. “Why do you not kiss them now?”
+Mahan screamed until daybreak. At cockcrow they were gone, and only thorns and bones were left of the garden. He repented with all his heart, washed in clear water and laid his face on the earth. “You who show the way,” he said, “show me mine.”
+When he raised his head he saw a man in green. “I am Khizr,” he said. “Give me your hand, close your eyes and open them.” Mahan did so, and was back in the first garden. His friends were wearing blue in mourning for him. He put on blue too, the colour of the sky.
+en>: Blue is the colour than which high heaven found no finer silk. Whoever takes on the colour of the sky has the sun itself for a loaf on the table.
+
+== sandal | h31 | h31:334 h31:336
+fa: گنبد صندلی: خیر و شر
+پنجشنبه، روز مشتری، بهرام جامهٔ صندلی‌رنگ پوشید. شاهدخت چین از دو همسفر گفت، یکی خیر و دیگری شر. در بیابان، آب خیر تمام شد و شر آب خود را پنهان کرد. خیر لعل‌هایش را داد، ولی شر چشم‌های او را خواست؛ آن‌ها را کند و آب هم نداد.
+دختر چوپانی کُرد او را یافت و آب داد. پدرش درختی می‌شناخت که برگش چشم را درمان می‌کند. خیر بینا شد و با دختر پیوند بست. سپس با همان برگ‌ها دختر بیمار شاه و دختر وزیر را درمان کرد و سرانجام خود شاه شد.
+روزی شر را دید و او را بخشید. ولی کُرد در پی‌اش تاخت، گفت: «اگر خیر نیک‌اندیش است، تو شری و جز شر نخواهی دید»، و سرش را برید.
+en: The sandalwood dome: Good and Evil
+On Thursday, the day of Jupiter, Bahram wore the colour of sandalwood. The princess of China told of two travellers, one named Good and the other Evil. In the desert Good's water ran out, and Evil kept his own a secret. Good offered his rubies, but Evil wanted his eyes; he put them out, and gave him no water.
+A Kurdish herdsman's daughter found him and gave him drink. Her father knew a tree whose leaves heal the eyes. Good saw again and married the girl. With the same leaves he later healed the king's sick daughter and the vizier's, and in the end he became king himself.
+One day he met Evil, and forgave him. But the Kurd went after him. “If Good thinks kindly, you are Evil, and nothing but evil will come to you,” he said, and cut off his head.
+en>: “See,” said Evil, “swift heaven gave me the name of Evil, and you the name of Good. In this danger, do to me what befits someone with a name like yours.”
+
+== white | h32 | h32:318 h32:319
+fa: گنبد سپید: باغ و باغبان
+آدینه، روز ناهید، بهرام سپید پوشید. شاهدخت ایران از جوانی پارسا گفت که به باغ خود رفت و در را بسته دید؛ از درون آواز ساز و خنده می‌آمد. از رخنهٔ دیوار به درون رفت و نگهبانان، بی‌آن‌که بشناسندش، او را زدند.
+چون شناختندش، پوزش خواستند و او یکی از دختران چنگ‌نواز را پسندید. هر بار که آن دو تنها می‌شدند، چیزی خلوتشان را بر هم می‌زد: دیواری می‌ریخت، گربه‌ای می‌جست، روباهی می‌گذشت.
+جوان دانست که خدا او را از کار ناروا نگه می‌دارد. بامداد با همان دختر پیمان زناشویی بست.
+en: The white dome: the garden and its owner
+On Friday, the day of Venus, Bahram wore white. The princess of Iran told of a virtuous young man who went to his own garden and found the gate shut, with music and laughter inside. He climbed in through a gap in the wall, and the guards, who did not know him, beat him.
+When they learned who he was they begged his pardon, and he took a liking to one of the girls, a harpist. But each time the two were alone, something disturbed them: a wall came down, a cat leapt, a fox ran past.
+The young man understood that God was keeping him from doing wrong. In the morning he married her.
+en>: In whiteness is the brightness of the day, and from whiteness the moon lights up the world. Every colour is stained with pretence but white, which nothing has stained.
+
+== shepherd | h34 | h34:70 h34:69
+fa: شبان و سگ خائن
+بهرام سرگرم خوشی بود و وزیری ستمگر کشور را تباه می‌کرد. روزی، تنها و تشنه، به خیمهٔ پیرمردی رسید و سگی را دید که از درخت آویخته بود.
+شبان گفت: «این سگ سال‌ها گله‌ام را پاس می‌داد. گوسفندانم یکی‌یکی کم می‌شدند، تا دیدم با ماده‌گرگی دوست شده و گله را به او می‌سپارد.»
+شاه فهمید که گله، مردم‌اند و سگ، وزیر او. به شهر بازگشت، هفت زندانی بی‌گناه را شنید و وزیر را کیفر داد.
+en: The shepherd and the faithless dog
+Bahram lived for pleasure while an unjust vizier ruined the land. One day, alone and thirsty, he came to an old man's tent and saw a dog hanging from a tree.
+“This dog guarded my flock for years,” said the shepherd. “Then my sheep began to go missing, one after another, until I saw that he had made friends with a she-wolf and was giving the flock to her.”
+The king understood: the flock was his people, and the dog was his vizier. He went back to the city, heard seven innocent prisoners, and punished the vizier.
+en>: In this picture of how men live, I am the shepherd and my people are the flock. He said to himself: “From this old herdsman I have learned to be a king. What good counsel!”
+
+== cave | h37 | h37:73 h37:117
+fa: ناپدید شدن بهرام
+سال‌ها گذشت و بهرام هفت گنبد را به آتشکده‌ها سپرد. روزی در شکار، گورخری پیش او آمد و گریخت. شاه در پی‌اش تاخت، به درون غاری ژرف رفت و دیگر بازنگشت.
+یاران غار را جستند و کسی را نیافتند. مادرش آمد و زمین را کند و کند، تا آن‌که ندایی شنید: «امانتی به تو سپرده بودند و بازگرفتند. به خانه بازگرد.»
+«گور» هم گورخر است و هم آرامگاه؛ بهرام گور همهٔ عمر در پی گور بود و سرانجام گور او را گرفت.
+en: Bahram vanishes
+Years passed, and Bahram gave the seven domes over to the fire temples. One day, at the hunt, a wild ass came before him and fled. The king rode after it into a deep cave, and never came back.
+His men searched the cave and found nobody. His mother came and had the ground dug and dug again, until she heard a voice: “You were lent a treasure, and it has been taken back. Go home.”
+In Persian the word “gur” is both a wild ass and a grave. All his life Bahram Gur had hunted the gur, and in the end the gur took him.
+en>: You who tell of Bahram's gur, the wild ass: now look for his gur, the grave, and leave the rest. Whoever comes to this wayside inn must walk out of it again.
+
+== mirror | s19 | s19:6 s19:7
+fa: آینهٔ اسکندر
+پیش از اسکندر آینه‌ای نبود. فرمود آینه بسازند. زر و سیم را آزمودند و چهره در آن‌ها درست پیدا نشد؛ هر گوهری نقشی دیگر نشان می‌داد.
+سرانجام آهن را صیقل دادند. آینهٔ پهن چهره را پهن می‌کرد و آینهٔ دراز پیشانی را بلند. تنها گرد بود که راست نشان داد. اسکندر نخستین کسی بود که چهرهٔ خود را در آن دید، شاد شد و پشت آینه را بوسید.
+نظامی بیت‌های امید را در آغاز همین داستان آورده است.
+en: Alexander's mirror
+Before Alexander there were no mirrors, says Nizami. He ordered one to be made. They tried gold and silver, but no face appeared rightly in them; every metal showed another picture.
+At last they polished iron. A broad mirror made the face broad, a long one made the forehead high. Only the round one told the truth. Alexander was the first to see his own face in it; he was glad, and kissed the back of the mirror.
+The famous lines on hope stand at the beginning of this tale.
+en>: Do not lose hope in a time of hardship, for out of the black cloud falls white water. Do not shut the door of remedy upon yourself; many a bitter thing has turned out to be a blessing.
+
+== battle | s25 | s26:94 s26:95
+fa: نبرد دارا و اسکندر
+دارا، شاه ایران، از اسکندر خراج خواست. اسکندر نپذیرفت و نامه‌ها و پیام‌های تلخ میانشان رفت. دارا اندرز پیران را نشنید و جنگ درگرفت.
+دو سپاه چون دو دریای آهن به هم خوردند. دو سرهنگ دارا که از ستم او رنجیده بودند، پنهانی نزد اسکندر رفتند و پیمان بستند که فردا کار شاه خود را تمام کنند. اسکندر پذیرفت؛ گناهی که بعد از آن سخت پشیمان شد.
+en: The battle of Darius and Alexander
+Darius, king of Iran, demanded tribute from Alexander. Alexander refused, and bitter letters and messages went between them. Darius would not listen to the counsel of the old, and it came to war.
+The two armies met like two seas of iron. Two officers of Darius, who had suffered from his injustice, went secretly to Alexander and swore to make an end of their own king the next day. Alexander agreed, and it was a sin he bitterly regretted.
+en>: The two armies came together in one place, and grew weary of the fight. They went from the battle to their camp, and washed the wounds of their bodies and the dust from their faces.
+
+== dara | s26 | s26:127 s26:128 s26:131
+fa: مرگ دارا
+دو سرهنگ در میان نبرد به دارا زخم زدند و مژدهٔ آن را به اسکندر بردند. اسکندر بر سر او شتافت، سر خون‌آلودش را بر زانو گذاشت و گریست.
+دارا گفت: «رهایم کن تا بخوابم. اگر تاج را می‌خواهی، دمی درنگ کن تا بگذرم.» اسکندر سوگند خورد که از این مرگ خشنود نیست و از خواسته‌هایش پرسید.
+دارا سه چیز خواست: داد خون او را بستاند، با خاندانش به نیکی رفتار کند و دخترش روشنک را به همسری بگیرد. اسکندر هر سه را پذیرفت.
+en: The death of Darius
+In the midst of the battle the two officers struck Darius down, and brought the news to Alexander. He hurried to him, laid the bleeding head on his knee, and wept.
+“Leave me, let me sleep,” said Darius. “If you want the crown, wait only a moment, until I have gone.” Alexander swore that he had no joy in this death, and asked what he wished.
+Darius asked three things: that his blood be avenged, that his family be treated well, and that Alexander take his daughter Roxana as his wife. Alexander promised all three.
+en>: I am the crown of this earth; do not shake me, lest the earth shake. Leave me, for a sweet sleep is taking me; earth takes the water and heaven the fire of my life. If you mean to take the crown from my head, let me have one moment, until I pass.
+
+== nushabeh | s33 | s33:141 s33:142 s33:183
+fa: اسکندر و نوشابه
+بردع سرزمینی بود سبز چون بهشت، که زمستانش هم بوی بهار داشت. نوشابه بر آن فرمان می‌راند؛ زنی دانا و دلیر، که در روز سختی مردمش را می‌نواخت. هزار دختر خدمتش می‌کردند و هیچ مردی به کاخش راه نداشت. روزها بر تختی بلورین می‌نشست و شب‌ها، تنها، در خانه‌ای از مرمر خدا را می‌پرستید.
+اسکندر با سپاهش به آن‌جا رسید و از آن همه آب و کشتزار در شگفت ماند. نوشابه هر روز برایش خوراک می‌فرستاد. اسکندر خواست بداند آن‌چه از این زن می‌گویند راست است یا دروغ. پس جامهٔ فرستادگان پوشید و به کاخ او رفت.
+نوشابه با ترنجی خوش‌بو در دست، بر تخت نشسته بود. فرستاده چون شیر درآمد؛ نه شمشیر از کمر گشود و نه سر خم کرد. نوشابه سراپای او را نگریست و شناختش، ولی چیزی نگفت.
+فرستاده گفت: «شاه می‌پرسد چرا از ما رو گرداندی؟ فردا به درگاه ما بیا.» نوشابه گفت: «از شمشیر اسکندر چه می‌گویی؟ اسکندر تویی! مرا خواندی و خود به دام آمدی.» گفت: «اسکندر دریاست و من جوی آب. مگر او چنان بی‌کس است که پیغامش را خود ببرد؟»
+نوشابه فرمود حریری آوردند که چهرهٔ شاهان بر آن نقش بود. آن را به دست او داد و گفت: «این چهرهٔ کیست؟ خورشید را با گل نپوشان.» اسکندر حریر را باز کرد و چهرهٔ خود را دید. رنگش چون کاه شد و پاسخی نداشت.
+نوشابه نرم شد و گفت: «نترس، این خانه خانهٔ توست. به هر کشوری نقاشی فرستاده‌ام تا چهرهٔ شاهان را بکشد. اگر تو شیرمردی، من شیرزنم. در نبرد، شیر شیر است، چه ماده چه نر.» آن‌گاه از تخت پایین آمد و پیش او بر کرسی زرین نشست.
+پس خوانی شاهانه گستردند. ولی پیش اسکندر چهار کاسهٔ بلور گذاشتند، پر از زر و لعل و یاقوت و مروارید. نوشابه گفت: «بخور!» شاه گفت: «این‌ها همه سنگ است. آدمی سنگ را چگونه بخورد؟»
+نوشابه خندید: «اگر سنگ از گلو پایین نمی‌رود، چرا برای آن این‌همه می‌جنگی؟ آنان که این سنگ‌ها را گرد آوردند، نخوردند و گذاشتند و رفتند.» اسکندر گفت: «این سخن آن‌گاه درست بود که خودت گوهر نداشتی! ولی می‌بینم که حق با توست. هزار آفرین بر زن خردمند!»
+آن‌گاه خوراک آوردند و نوشابه خود نخست از همه چشید. هنگام رفتن، شاه پیمان نوشت که به او آزاری نرساند. روز دیگر نوشابه چون ماه تمام به اردوگاه او آمد. اسکندر او را بر کرسی زر نشاند و تا شب جشن گرفتند.
+en: Alexander and Queen Nushabeh
+Barda was a land as green as paradise, where even winter smelled of spring. Its queen was Nushabeh, wise and brave, and kind to her people in hard times. A thousand girls served her, and no man might enter her palace. By day she sat on a crystal throne; at night she prayed alone in a marble house.
+Alexander came there with his army and marvelled at its green fields. Each day Nushabeh sent him food. To learn if the tales about her were true, he dressed as his own envoy and went to her palace.
+Nushabeh sat on her throne, a scented citron in her hand. The envoy came in like a lion; he did not take off his sword, and he did not bow. She looked him over from head to foot and knew him, but said nothing.
+“The king asks why you have turned away from him,” he said. “Come to his court tomorrow.” “Why talk of Alexander’s sword?” she answered. “You are Alexander! You called me, and walked into the trap yourself.” “Alexander is the sea, I am a stream,” he said. “Has he no one to send?”
+She sent for a roll of silk on which the kings were painted, and put it in his hand. “Whose face is this? Do not cover the sun with clay.” Alexander unrolled the silk and saw his own face. He turned as pale as straw and had no answer.
+Then she spoke gently. “Do not be afraid; this house is yours. I sent painters to every land to paint its king. If you are a lion, I am a lioness, and in battle a lion is a lion, male or female.” She came down from her throne and sat before him on a golden chair.
+A royal feast was laid. But before Alexander stood four crystal bowls, full of gold, garnets, rubies and pearls. “Eat!” said Nushabeh. “These are all stones,” said the king. “How can a man eat stones?”
+Nushabeh laughed. “If a stone will not go down your throat, why do you fight so hard for it? Those who gathered these stones did not eat them; they left them behind.” “If only you had no jewels yourself!” said Alexander. “But I see you are right. A thousand praises to the wise woman!”
+Then the food came, and Nushabeh tasted it first. Before he left, the king promised in writing never to harm her. The next day she came to his camp like the full moon. He gave her a golden chair, and they feasted until night.
+en>: Why talk to me about the sword of Alexander? You are Alexander; look to your own case. … I am a lioness, if you are a lion; male or female, a lion is a lion in the fight.
+
+== painters | s44 | s44:43 s44:45
+fa: نقاشان رومی و چینی
+در بزم خاقان چین سخن از هنر رفت: نقاشان روم چیره‌دست‌ترند یا چین؟ پرده‌ای در میان تالاری کشیدند و هر گروه در یک سو به کار نشست، پنهان از دیگری.
+چون پرده را برداشتند، دو دیوار یکسان بود و همه در شگفت ماندند. حکیمی فرمود پرده را باز بکشند: نقش رومیان بر جا ماند و دیوار چینیان تیره شد.
+راز پیدا شد: رومیان نقاشی کرده بودند و چینیان دیوار خود را چنان صیقل داده بودند که آن نقش را بازمی‌تاباند. داوری این بود که هر یک در هنر خود یگانه است.
+en: The Greek and the Chinese painters
+At the feast of the Khan of China they talked about art: who paints better, the people of Rum or of China? A curtain was drawn across a hall, and each side set to work, hidden from the other.
+When the curtain was lifted, the two walls were the same, and everyone was amazed. A wise man had the curtain drawn again: the painting of the Greeks remained, and the Chinese wall went dark.
+Then the secret was out. The Greeks had painted; the Chinese had polished their wall until it reflected the painting. The verdict was that each was without equal in his own art.
+en>: Every picture that the one side took on, the other side received by its brightness. No one can paint like the Greek; in polishing, the Chinese has the upper hand.
+
+== hermit | s36 | s36:77 s36:81
+fa: زاهد دربند
+دزی بر گذرگاه دربند راه را بر اسکندر بست. چهل روز جنگیدند و نه کمند به بارویش رسید و نه منجنیق در آن کارگر شد.
+اسکندر پرسید که آیا در این کوه گوشه‌نشینی هست. شبانه با چند تن به غار زاهدی رفت که خوراکش مشتی گیاه بود. زاهد او را در تاریکی شناخت و اسکندر از او یاری خواست.
+پیر دعا کرد و گفت: «برخیز که آن دز از پا درآمد.» دژبان خود آمد و کلید را پیش شاه گذاشت: همان شب دو برج دز فرو ریخته بود.
+en: The hermit of Derbent
+A fortress at the pass of Derbent barred Alexander's way. For forty days they fought; no rope reached its walls, and no catapult could harm it.
+Alexander asked whether some hermit lived in those mountains. By night, with a few men, he went to the cave of an ascetic who lived on a handful of herbs. The old man knew him in the dark, and Alexander asked for his help.
+The hermit prayed, and said: “Rise and go; the fortress has fallen.” Its keeper himself came and laid down the key: that night two of its towers had broken down.
+en>: I have not seen the world keep faith, and nobody seeks a friend in the faithless. Herbs are my clothing and herbs my food; with this alchemy I turn stone into gold.
+
+== water | s60 | s60:78 s60:92 s60:94
+fa: آب زندگانی
+در بزم اسکندر هر کس از شگفتی سرزمینی سخن می‌گفت. پیری کهن‌سال گفت: «در شمال، زیر قطب، پرده‌ای از سیاهی هست که نامش ظلمات است. در آن چشمه‌ای زلال است و هر که از آن بنوشد، از مرگ می‌رهد.» آرزوی آن آب در دل شاه افتاد.
+اسکندر جوانان نیرومند را برگزید و فرمود هیچ پیر و بیماری همراه نیاید. یک ماه به سوی شمال راندند، تا روشنایی یک‌باره از میان رفت. همه درماندند: به تاریکی می‌توان رفت، ولی راه بازگشت را چه کسی پیدا می‌کند؟
+جوانی پدر نود ساله‌اش را در صندوقی پنهان کرده و با خود آورده بود، چون دل جدایی از او را نداشت. شب از او چاره پرسید. پیر گفت: «مادیانی بیاورید که نخستین کره‌اش را می‌زاید. کره را همان‌جا پیش چشم مادر بکشید. هنگام بازگشت، دل مادر راه را پیدا می‌کند.»
+جوان این را به شاه گفت و راز پدر را نیز پنهان نکرد. شاه خشمگین نشد و گفت: «جوان، هر چند دلیر باشد، در روز چاره به پیران نیاز دارد.» و همان کرد که پیر گفته بود.
+آن‌گاه اسب تیزرو خود و گوهری را به خضر داد و گفت: «تو پیش‌رو ما باش. هر جا آب زندگانی باشد، این گوهر می‌درخشد. چون نوشیدی، مرا خبر کن.» خضر تنها در تاریکی رفت و بسیار گشت.
+ناگهان گوهر درخشید و چشمه پیدا شد: چون نقره‌ای که از دل سنگ بجوشد، چون ماه تمام در شب. خضر سر و تن شست، نوشید و زندگی جاوید یافت. سپس چشم به چشمه دوخت تا شاه برسد؛ ولی در یک چشم به هم زدن، چشمه ناپدید شد. خضر دانست که اسکندر از آن بهره‌ای ندارد و خود نیز از چشم او پنهان شد.
+اسکندر چهل روز در تاریکی گشت و ناامید بازگشت. در راه، فرشته‌ای دست بر دست او مالید و گفت: «همهٔ جهان را گرفتی و هنوز سیر نشده‌ای!» سنگی کوچک به او داد و گفت: «هم‌وزن این سنگ را پیدا کن.» آوازی نیز آمد: «اسکندر آب زندگانی را جست و ندید؛ خضر نجسته به آن رسید.»
+آوازی دیگر گفت: «هر که از این ریگ‌ها بردارد پشیمان می‌شود و هر که برندارد، پشیمان‌تر.» برخی اندکی برداشتند و برخی هیچ. مادیان پیشاپیش رفت و پس از چهل روز دیگر، آفتاب پدیدار شد. ریگ‌ها همه یاقوت سرخ بود! آنان که کم برداشته بودند افسوس خوردند و آنان که برنداشته بودند، بیشتر.
+شاه سنگ کوچک را در ترازو گذاشت. هر چه سنگ از کوه آوردند، باز آن سنگ سنگین‌تر بود. خضر از دور آمد و گفت: «با خاک بسنجیدش.» مشتی خاک در ترازو ریختند و برابر شد. اسکندر دریافت که خود نیز از خاک است و تنها خاک او را سیر می‌کند.
+en: The Water of Life
+At Alexander’s feast the guests told of wondrous lands. An old man said: “In the north, under the Pole, is the Land of Darkness, behind a black veil. In it is a spring, and whoever drinks from it escapes death.” The king longed for that water.
+He chose strong young men and let no one old or sick come. They rode north for a month, until the light was gone. But who would find the way back?
+One young man could not bear to leave his father of ninety, and had brought him hidden in a chest. He asked his advice. “Take a mare bearing her first foal,” said the old man. “Kill the foal here, before its mother’s eyes. When you return, her heart will find the way.”
+The young man told the king everything. The king was not angry. “However brave the young are,” he said, “in need they turn to the old.” And he did as the old man said.
+He gave Khizr his swift horse and a jewel. “Ride ahead,” he said. “Near the Water of Life this jewel will shine. When you have drunk, tell me.” Khizr rode alone into the dark and searched long.
+Suddenly the jewel shone, and there was the spring, like silver welling from the rock, like the full moon at night. Khizr washed, drank, and won everlasting life. He watched the spring, to show the king, but in a blink it was gone. Khizr understood that Alexander had no share in it, and he too hid from him.
+For forty days Alexander searched the dark, then turned back without hope. An angel touched his hand. “You have taken the whole world, and still you are not full!” He gave him a small stone: “Find something that weighs the same.” And a voice called: “Alexander sought the Water of Life and did not find it; to Khizr it came unsought.”
+Another voice said: “Whoever picks up these pebbles will be sorry, and whoever does not will be sorrier.” Some took a few, some none. The mare went ahead, and after forty more days the sun appeared. The pebbles were red rubies! Those with few were sorry, those with none still more.
+The king laid the small stone in the scales, and it outweighed all the rocks they brought. Khizr came from afar and said: “Weigh it against dust.” One handful, and the scales were level. Alexander understood that he too was dust, and only dust would fill him.
+en>: Alexander sought the Water of Life and did not find it; to Khizr, unsought, the Water of Life came. He ran after what was not his portion; when it is not your portion, what use is running? One man sows the seed and another reaps; happy is he who hears these words.
+
+== horns | q9 | q9:68
+fa: راز گوش‌های اسکندر
+اسکندر را «ذوالقرنین»، صاحب دو شاخ، می‌خواندند و هر کس دلیلی می‌آورد. یکی از آن داستان‌ها این است که گوش‌های درازی داشت و جز آرایشگرش کسی نمی‌دانست.
+آرایشگر تازه‌ای راز را دید و شاه تهدیدش کرد که خاموش بماند. راز در دلش سنگینی کرد، تا آن‌که به بیابان رفت و آن را در چاهی گفت.
+از چاه نی‌ای رویید. شبانی از آن نی ساخت و نی می‌خواند: «اسکندر دو گوش دراز دارد.» شاه دانست که هیچ رازی پنهان نمی‌ماند و آرایشگر را بخشید.
+en: The secret of Alexander's ears
+Alexander was called the Two-Horned, and everyone had a reason to give. One of the stories says that he had long ears, and that nobody knew it but his barber.
+A new barber saw the secret, and the king warned him to be silent. It weighed on his heart, until he went out into the wild and told it to a well.
+A reed grew out of the well. A shepherd cut a flute from it, and the flute sang: “Alexander has two long ears.” The king understood that no secret stays hidden, and he pardoned the barber.
+en>: Even a vapour shut up in hard rock will in the end come out into the open.
+
+== philosophers | q19 | q1:1
+fa: هفت حکیم
+اسکندر هفت دانا را گرد خود نشاند: ارسطو، والیس، بلیناس، سقراط، فرفوریوس، هرمس و افلاطون. پرسید: «این جهان از کجا آغاز شد؟ نخست چه بود؟»
+یکی از جنبش آغاز کرد و یکی از آب، دیگری از زمین یا از گوهری نادیدنی. هر کس پاسخی داد و هیچ‌یک همانند دیگری نبود.
+اسکندر گفت که این نقش بی‌نقاش نیست، ولی چگونگی آن را نمی‌دانیم. در پایان، نظامی خود نیز سخن می‌گوید: نخستین چیزی که خدا آفرید، خرد بود.
+en: The seven sages
+Alexander seated seven wise men round him: Aristotle, Thales, Apollonius, Socrates, Porphyry, Hermes and Plato. “Where did this world begin?” he asked. “What was there first?”
+One began with motion, one with water, another with earth or with a substance nobody can see. Each gave his answer, and no two were alike.
+Alexander said that this picture cannot be without a painter, but how it was made we do not know. At the end Nizami speaks as well: the first thing God created was reason.
+en>: Wherever wisdom brings a treasure to light, it makes the name of God the key to it.
+
+== city | q36 | q36:123 q36:124 q36:125
+fa: شهر نیکان
+در پایان سفرهایش، پس از بستن سد یأجوج، اسکندر به سرزمینی رسید که باغ‌هایش دیوار نداشت و گله‌هایش چوپان. شهر دروازه نداشت و دکان‌ها قفل.
+از مردم پرسید چگونه چنین بی‌هراسید؟ گفتند: «دروغ نمی‌گوییم و راستی پیشهٔ ماست. هر که زیانی ببیند، زیانش را از دارایی خود پر می‌کنیم. کسی بیش از دیگری ندارد. از دزد نمی‌ترسیم و پشت سر کسی بد نمی‌گوییم.»
+اسکندر گفت: «اگر مردم این‌اند، ما چه‌ایم؟ اگر پیش‌تر اینان را دیده بودم، گرد جهان نمی‌گشتم.»
+en: The city of the good
+At the end of his travels, after building the wall against Gog and Magog, Alexander came to a land where the gardens had no walls and the flocks no shepherd. The city had no gates and the shops no locks.
+How can you live so without fear, he asked. “We do not lie; we live by the truth,” the people said. “If one of us suffers a loss, we make it good from what we have. Nobody owns more than another. We fear no thieves, and speak ill of no one behind his back.”
+“If these are human beings,” said Alexander, “what are we? Had I seen them before, I would not have wandered round the world.”
+en>: If one of us suffers a loss and we learn of it, we make it good from our own purses. None of us has more than another; we all have an equal share.
+
+== mother | q39 | q39:104 q39:108
+fa: نامهٔ اسکندر به مادر
+اسکندر دور از خانه بیمار شد و مرگ را نزدیک دید. به مادرش نامه نوشت و او را به هرچه گرامی است سوگند داد که بی‌تابی نکند.
+نوشت: «اگر خواستی سوگواری کنی، خوانی بگستر و همه را بخوان؛ ولی بگو تنها کسی از آن بخورد که عزیزی را در خاک ندارد. اگر کسی دست به خوان برد، تو هم غم من بخور؛ و اگر نه، غم مرا رها کن.»
+فرموده بود یک دستش را از تابوت بیرون بگذارند و مشتی خاک در آن: فرمانروای هفت کشور از این جهان جز خاک با خود نبرد.
+en: Alexander's letter to his mother
+Far from home Alexander fell ill, and saw death near. He wrote to his mother, and by everything that is dear begged her not to despair.
+“If you wish to mourn,” he wrote, “spread a table and invite everyone, but say that only those may eat who have no loved one in the earth. If anyone reaches for the food, then grieve for me; and if nobody does, let my sorrow go.”
+He had ordered that one of his hands be left outside the coffin with a handful of dust in it: the ruler of seven lands took nothing from this world but dust.
+en>: As the abundance of our life is but a little, whether it be ten years or a hundred is one. Now that this house of illusion no longer stays with me, may those I leave behind be given patience.

@@ -1,0 +1,154 @@
+name: Publish
+
+# Started by hand from the Actions tab: "Run workflow". A push starts nothing.
+# It runs the tests and, if they pass, puts the app on GitHub Pages.
+# (Needs Settings → Pages → Source: GitHub Actions, once.)
+on:
+  workflow_dispatch:
+    inputs:
+      screenshots:
+        description: Update the README screenshots
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+# One at a time.
+concurrency:
+  group: nizami-publish
+
+jobs:
+  # Tests of the five books, the scenes, the search and the offline files, and browser tests of the app.
+  # Nothing is published unless they pass. They run in Playwright's own image, which already
+  # has Chromium and everything it needs: nothing to download or install on each run.
+  test:
+    if: github.ref_name == github.event.repository.default_branch # GitHub Pages only accepts this one
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    container:
+      image: mcr.microsoft.com/playwright:v1.66.1-noble # the same version as assets/package.json
+      options: --ipc=host
+    defaults:
+      run:
+        working-directory: assets
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Install the test tools
+        run: npm ci
+      - name: Tests
+        run: npm test
+
+  publish:
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Prepare the offline files
+        run: |
+          # The number of this run is new each time: that is how saved copies of the app notice that there are new files.
+          sed -i "s/^const VERSION = \"dev\";/const VERSION = \"$GITHUB_RUN_ID\";/" web/sw.js
+          grep -q "\"$GITHUB_RUN_ID\"" web/sw.js
+          # The sum of every file, so that installed apps load only what has changed.
+          (cd web && find . -type f -printf '%P\n' | sort | xargs -d '\n' sha1sum |
+            jq -R -n '[inputs | {(.[42:]): .[:40]}] | add' > ../files.json && mv ../files.json .)
+      # After the sums: these pages are not kept for offline use, the app has all of it.
+      - name: Make the pages for search engines and the sitemap
+        run: node assets/tools/site/make.mjs web
+      - name: Upload the site
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: web/
+      - name: Put it online
+        id: pages
+        uses: actions/deploy-pages@v5
+
+  # Once the new version is online: removes the earlier ones from the list of deployments on GitHub.
+  # (That list is only a record: the site itself is always the newest.)
+  delete-earlier-deployments:
+    needs: publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      deployments: write
+    steps:
+      - name: Delete the earlier deployments
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          list="repos/$GITHUB_REPOSITORY/deployments"
+          all=$(gh api --paginate "$list?environment=github-pages&per_page=100" --jq '.[] | "\(.id) \(.sha)"' | sort -rn)
+          read -r newest sha <<< "$all"
+          # The newest must be the one of this run; otherwise nothing is deleted.
+          [ "$sha" = "$GITHUB_SHA" ] || { echo "The newest deployment ($newest) is not from this run."; exit 1; }
+          for id in $(tail -n +2 <<< "$all" | cut -d ' ' -f 1); do
+            gh api --silent "$list/$id/statuses" -f state=inactive # GitHub deletes only inactive ones
+            gh api --silent -X DELETE "$list/$id"
+            echo "Deleted $id"
+          done
+
+  # Only when asked for: takes the README screenshots and commits them. (That commit starts no new run.)
+  take-screenshots:
+    needs: test
+    if: inputs.screenshots
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    container:
+      image: mcr.microsoft.com/playwright:v1.66.1-noble
+      options: --ipc=host
+    defaults:
+      run:
+        working-directory: assets
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Install the test tools
+        run: npm ci
+      - name: Take the README screenshots
+        run: node tests/screenshots.mjs new-screenshots
+      - name: Keep the screenshots
+        uses: actions/upload-artifact@v7
+        with:
+          name: screenshots
+          path: assets/new-screenshots # (in the checkout: a container sees runner.temp elsewhere)
+          retention-days: 14
+
+  screenshots:
+    needs: take-screenshots
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: screenshots
+          path: assets/screenshots
+      - name: Commit the screenshots
+        env:
+          ACTOR: ${{ github.actor }}
+          ACTOR_ID: ${{ github.actor_id }}
+        run: |
+          # Committed in the name of whoever started the run.
+          git config user.name "$ACTOR"
+          git config user.email "$ACTOR_ID+$ACTOR@users.noreply.github.com"
+          git add assets/screenshots
+          if git diff --cached --quiet; then echo "Screenshots unchanged."; exit 0; fi
+          git commit -m "Update screenshots"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"

@@ -1,0 +1,19 @@
+{
+  "lang": "fa",
+  "dir": "rtl",
+  "name": "Nizami",
+  "short_name": "Nizami",
+  "description": "متن کامل پنج گنج نظامی، داستان‌های آن به زبان ساده به فارسی و انگلیسی، نگاره‌های کهن و فرهنگ معین.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#10204f",
+  "theme_color": "#10204f",
+  "related_applications": [{ "platform": "webapp", "url": "https://jmazyar.github.io/Nizami/manifest.webmanifest" }],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
